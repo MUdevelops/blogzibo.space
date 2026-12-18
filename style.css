@@ -48,3 +48,7 @@ textarea{width:100%;min-height:265px;font:15px/1.6 monospace;resize:vertical;dis
 #status{overflow-wrap:anywhere}.error{color:#a82111}.box button{padding:10px 14px;font-size:15px}
 @media(max-width:880px){.intro,.desk{grid-template-columns:1fr;gap:34px}.intro{padding:38px 0 44px}.demo{max-width:590px;width:100%}.hero{border-radius:0 0 22px 22px}.desk{gap:16px}}
 @media(max-width:550px){.demo,.box{padding:18px}.intro h1{font-size:clamp(45px,12vw,64px)}.track span{font-size:12px;width:44%}.track span+span{width:36%}.intro .btn,.textlink{font-size:15px}.intro .btn{padding:12px 15px}.wave{height:86px}.box label{font-size:15px}.box button{font-size:14px;padding:9px}.studio{margin-top:25px}}
+.drift{width:100%;order:3;font-size:15px}.drift>div{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.drift label{display:block;margin-top:10px}.drift #scale{display:inline-block;width:20px;height:20px;vertical-align:middle;accent-color:#17433f}.drift>div input{width:100%}
+.drift summary,.spec summary{font-weight:750;cursor:pointer;padding-block:10px}.spec{margin-top:20px;border-block:1px solid #bccbc3}.spec p{max-width:70ch;margin:8px 0 20px}.drift:has(#scale:checked){order:0}
+.params input:disabled{opacity:.45}

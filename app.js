@@ -42,6 +42,18 @@ function format(t,vtt){
 function serialize(cues,vtt,delta){
  return (vtt?'WEBVTT\n\n':'')+cues.map(({start,end,lines,n})=>n+'\n'+format(start+delta,vtt)+' --> '+format(end+delta,vtt)+'\n'+lines.join('\n')).join('\n\n')+'\n'
 }
+function correctDrift(cues,points){
+ if(points.some(v=>!Number.isFinite(v)||v<0))fail('Enter four nonnegative reference times in seconds.')
+ const [a,b,c,d]=points.map(v=>Math.round(v*1000))
+ if(c<=a||d<=b)fail('Last reference times must come after the first pair.')
+ const ratio=(d-b)/(c-a)
+ const move=v=>Math.round(b+(v-a)*ratio)
+ return cues.map(cue=>{
+  const start=move(cue.start),end=move(cue.end)
+  if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||end<=start)fail('These reference points collapse a cue. Check both time pairs.')
+  return {...cue,start,end}
+ })
+}
 function report(cues,limit,width){
  if(!Number.isFinite(limit)||!Number.isInteger(width)||limit<=0||width<1)fail('Use a positive speed and a whole number for line length.')
  let maxEnd=0,previous=-1,count=0
@@ -64,6 +76,7 @@ if($('source')){
   revision++;$('status').className=error?'error':'';$('status').textContent=message;$('result').value='';$('download').disabled=true
  }
  document.querySelectorAll('#source,.params input,select').forEach(el=>el.oninput=()=>clear())
+ if($('scale'))$('scale').onchange=()=>{$('shift').disabled=$('scale').checked;clear()}
  $('sample').onclick=()=>{
   $('source').value='1\n00:00:01,000 --> 00:00:03,250\nListen closely.\n\n2\n00:00:03,200 --> 00:00:04,000\nHear that sound behind the door?'
   clear('Sample loaded. Try your settings.')
@@ -89,10 +102,12 @@ if($('source')){
     $('result').value=report(cues,+$('speed').value,+$('width').value);filename='caption-report.txt'
    }else{
     const target=$('format')?$('format').value==='vtt':vtt
-    if($('shift')&&!/^-?(?:\d+|\d*\.\d{1,3})$/.test($('shift').value))fail('Enter seconds with up to three decimal places.')
+    const scale=$('scale')?.checked
+    if(!scale&&$('shift')&&!/^-?(?:\d+|\d*\.\d{1,3})$/.test($('shift').value))fail('Enter seconds with up to three decimal places.')
     if(cues.some((c,i)=>i&&c.start<cues[i-1].start))fail('Sort cues by start time before exporting.')
-    const delta=$('shift')?Math.round(Number($('shift').value)*1000):0
-    $('result').value=serialize(cues,target,delta);filename='captions.'+(target?'vtt':'srt')
+    const delta=!scale&&$('shift')?Math.round(Number($('shift').value)*1000):0
+    const adjusted=scale?correctDrift(cues,['a1','b1','a2','b2'].map(id=>$(id).valueAsNumber)):cues
+    $('result').value=serialize(adjusted,target,delta);filename='captions.'+(target?'vtt':'srt')
    }
    $('status').textContent=cues.length+' cues processed. '+($('speed')?'Review the flags below.':'Cue numbers regenerated. Preview before publishing.')
    $('download').disabled=false

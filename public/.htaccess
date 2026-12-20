@@ -1,7 +1,9 @@
 ErrorDocument 404 /404.html
 Options -Indexes
 RewriteEngine On
-RewriteCond %{HTTP_HOST} ^www\.blogzibo\.space$ [NC,OR]
+RewriteCond %{HTTP_HOST} ^www\.blogzibo\.space(:[0-9]+)?$ [NC,OR]
+RewriteCond %{HTTP:X-Forwarded-Host} ^www\.blogzibo\.space(:[0-9]+)?$ [NC]
+RewriteRule ^ https://blogzibo.space%{REQUEST_URI} [R=301,L,NE]
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://blogzibo.space%{REQUEST_URI} [R=301,L]

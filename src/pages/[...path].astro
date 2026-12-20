@@ -15,9 +15,31 @@ const all=await posts()
 const infoText=Object.entries(info).find(([k])=>k===path)?.[1][1]
 const group=path.split('/')[0]
 const list=all.filter(p=>path==='sitemap'||path==='articles'||path==='latest'||(path==='featured'&&p.data.featured)||(path==='editors-picks'&&p.data.tags.includes('pick'))||path==='categories/'+p.data.category||path==='collections/'+cats.find(c=>c.slug===p.data.category)?.topic)
+const summaries:Record<string,string>={
+articles:'Explore all Blogzibo guides by subject, from testing AI automation and debugging websites to working with Python, audio and public data.',
+categories:'Browse Blogzibo by subject. Find AI tools, web development tutorials, privacy settings, learning resources and software comparisons.',
+collections:'Explore themed reading lists for working with data, creating digital media, learning by building and understanding your browser.',
+featured:'Start with featured Blogzibo guides on AI, productivity, creative tools and accessible technology, with examples and links to primary sources.',
+'editors-picks':'Read selected guides on summarizing meetings, preparing data portfolios, reviewing audio tools and checking files before automating tasks.',
+'categories/ai-tools':'Try prompts for meeting summaries and product data extraction, and test AI automation against ambiguous messages before using real mail.',
+'categories/useful-sites':'Compare search terms in Google Trends, recover archived pages and trace image credits with Openverse.',
+'categories/tech-explained':'Understand how browsers store data, reuse files after a 304 response and select responsive images for different screens.',
+'categories/fixes':'Diagnose missing images and slow page loads in Chrome or recover CSV fields that contain commas and quotation marks.',
+'categories/reviews':'Compare Audacity tools for fades, channel levels and amplification with examples drawn from the official audio manual.',
+'categories/productivity':'Plan a file cleanup, validate weekly exports and run a meeting that ends with a documented decision.',
+'categories/careers':'Build a data portfolio around a decision and explain code changes with a reviewer-friendly pull request.',
+'categories/business':'Scope a freelance automation pilot and check digital downloads before customers receive them.',
+'categories/development':'Learn TypeScript unions, native HTML disclosures and Python file searches with short code examples.',
+'categories/privacy':'Review Firefox site permissions and distinguish history, cookies and local files before clearing browser data.',
+'categories/learning':'Practice HTML and Python with a reading list, a dictionary exercise and free official learning materials.',
+'categories/discovery':'Compare NASA satellite images by date and create charts that communicate differences without relying on color.',
+'collections/data':'Practice with data from end to end. Extract fields, check CSV exports, test AI outputs and write code that handles missing values.',
+'collections/creators':'Find reusable images, edit audio and review site permissions with this reading list for digital creators.',
+'collections/browsers':'Explore browser behavior, practice HTML and learn how to test the assumptions behind a digital project.',
+'collections/practice':'Build practical skills by fixing a broken image, checking a download, reading a chart and comparing satellite views.'}
 const links=Object.entries(routes).filter(([k])=>path==='sitemap'?k!==path:k.startsWith(group+'/')&&path===group)
 ---
-<Base title={title} desc={infoText?.slice(0,156)||title+' from Blogzibo. Browse practical digital guides, worked examples and original discoveries.'} hide={['search','latest','sitemap'].includes(path)} schema={list.length?[{'@type':'ItemList',itemListElement:list.map((p,i)=>({'@type':'ListItem',position:i+1,url:root+url(p),name:p.data.title}))}]:[]}>
+<Base title={title} desc={summaries[path]||(infoText?infoText.split('. ')[0]+'.':'')||title+' from Blogzibo. Browse practical digital guides, worked examples and original discoveries.'} hide={['search','latest','sitemap'].includes(path)} schema={list.length?[{'@type':'ItemList',itemListElement:list.map((p,i)=>({'@type':'ListItem',position:i+1,url:root+url(p),name:p.data.title}))}]:[]}>
 <div class="intro"><small>Blogzibo / {group}</small><h1>{title}</h1></div>
 {infoText&&<div class="prose"><p>{infoText}</p><p><a href="https://github.com/MUdevelops/blogzibo.space/issues">Open the public contact desk ↗</a></p><a href="/authors/blogzibo/">Editorial desk</a> · <a href="/articles/">Read all articles</a></div>}
 {links.length>0&&<section class="topics">{links.map(([k,v])=><a href={'/'+k+'/'}>{v} ↗</a>)}</section>}

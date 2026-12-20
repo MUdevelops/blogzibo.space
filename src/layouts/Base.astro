@@ -4,7 +4,7 @@ import '@fontsource-variable/dm-sans/index.css'
 import '../styles/site.css'
 import Opening from '../components/Opening.astro'
 import {root} from '../lib'
-const {title,desc,image='/art/0.webp',schema=[],hide=false}=Astro.props
+const {title,desc,image='/art/0.webp',imageAlt='Chrome robot wearing headphones',published='',modified='',section='',schema=[],hide=false}=Astro.props
 const canonical=root+Astro.url.pathname
 const name=title+' · Blogzibo'
 const pub=import.meta.env.PUBLIC_ADSENSE||'ca-pub-7803836323354380'
@@ -12,13 +12,16 @@ const pub=import.meta.env.PUBLIC_ADSENSE||'ca-pub-7803836323354380'
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>{name}</title><meta name="description" content={desc}/><link rel="canonical" href={canonical}/>
-{hide&&<meta name="robots" content="noindex,follow"/>}
+<meta name="robots" content={hide?'noindex,follow':'index,follow,max-image-preview:large'}/>
+<meta property="og:site_name" content="Blogzibo"/>
+<meta property="og:image:alt" content={imageAlt}/><meta name="twitter:image:alt" content={imageAlt}/>
+{published&&<><meta property="article:published_time" content={published}/><meta property="article:modified_time" content={modified}/><meta property="article:section" content={section}/><meta name="author" content="Blogzibo"/><link rel="author" href="/authors/blogzibo/"/></>}
 <link rel="icon" href="/icon.svg"/><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="Blogzibo"/>
 <meta name="google-adsense-account" content={pub}/>
 <meta property="og:type" content={schema.some((s:any)=>s['@type']==='BlogPosting')?'article':'website'}/>
 <meta property="og:title" content={name}/><meta property="og:description" content={desc}/><meta property="og:url" content={canonical}/><meta property="og:image" content={root+image}/>
 <meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={name}/><meta name="twitter:description" content={desc}/><meta name="twitter:image" content={root+image}/>
-<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Organization',name:'Blogzibo',url:root},...schema]}).replaceAll('<','\\u003c')}/>
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':root+'/#organization',name:'Blogzibo',url:root+'/',logo:root+'/icon.svg'},...schema]}).replaceAll('<','\\u003c')}/>
 <script is:inline>try{document.documentElement.dataset.mode=localStorage.bz||'light'}catch{}</script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 {Astro.url.pathname==='/'&&<Opening/>}

@@ -16,7 +16,7 @@ const score=(a:Post)=>Number(d.relatedArticles.includes(a.data.slug))*8+Number(a
 const related=all.filter(a=>a.id!==p.id&&score(a)>0).sort((a,b)=>score(b)-score(a)).slice(0,3)
 const crumbs=[['Home','/'],[cat.short,'/categories/'+cat.slug+'/'],[d.title,url(p)]]
 ---
-<Base title={d.title} desc={d.description} image={d.featuredImage} schema={[{'@type':'BlogPosting',headline:d.title,description:d.description,datePublished:d.publishedAt,dateModified:d.updatedAt,image:root+d.featuredImage,author:{'@type':'Organization',name:d.author,url:root+'/authors/blogzibo/'},mainEntityOfPage:d.canonicalURL},{'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,path],j)=>({'@type':'ListItem',position:j+1,name,item:root+path}))}]}>
+<Base title={d.title} imageAlt={d.featuredImageAlt} published={d.publishedAt.toISOString().slice(0,10)} modified={d.updatedAt.toISOString().slice(0,10)} section={cat.name} desc={d.description} image={d.featuredImage} schema={[{'@type':'BlogPosting','@id':d.canonicalURL+'#article',url:d.canonicalURL,headline:d.title,description:d.description,articleSection:cat.name,inLanguage:'en',publisher:{'@id':root+'/#organization'},citation:d.sources,datePublished:d.publishedAt.toISOString().slice(0,10),dateModified:d.updatedAt.toISOString().slice(0,10),image:root+d.featuredImage,author:{'@type':'Organization',name:d.author,url:root+'/authors/blogzibo/'},mainEntityOfPage:d.canonicalURL},{'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,path],j)=>({'@type':'ListItem',position:j+1,name,item:root+path}))}]}>
 <progress aria-label="Reading progress" value="0" max="1"></progress>
 <div class="crumbs">{crumbs.map(([name,path],j)=>j<2?<a href={path}>{name} / </a>:name)}</div>
 <article data-pagefind-body>

@@ -10,7 +10,7 @@ const d=lead.data
 const used=new Set([lead.id])
 const groups=[['Latest discoveries',[1,2,3]],['Editor’s picks',[4,5,6]],['AI tools & workflows',[0,8,9]],['Useful websites',[1,10,7]],['Technology explained',[2,11,8]],['Digital solutions',[3,5,9]]] as const
 ---
-<Base title="The Digital Discovery Space" desc="Explore useful websites, AI workflows and practical technology guides with worked examples." schema={[{'@type':'WebSite',name:'Blogzibo',url:root},{'@type':'Blog',name:'Blogzibo',url:root}]}>
+<Base title="AI Tools, Useful Websites & Practical Tech Guides" desc="Explore useful websites, AI workflows and practical technology guides with worked examples." schema={[{'@type':'WebSite',name:'Blogzibo',url:root+'/',publisher:{'@id':root+'/#organization'}},{'@type':'Blog',name:'Blogzibo',url:root+'/',publisher:{'@id':root+'/#organization'}}]}>
 <div class="strip">{cats.map(c=><a href={'/categories/'+c.slug+'/'}>{c.short}</a>)}</div>
 <Ad slotName="HEADER"/>
 <a class="hero" href={url(lead)}><div><small>✦ &nbsp; Featured discovery &nbsp; / &nbsp; AI tools</small><h1>{d.title}</h1><p>{d.description}</p><span class="pill">Read the story &nbsp; ↗</span></div><img width="378" height="333" fetchpriority="high" src={d.featuredImage} alt={d.featuredImageAlt}/></a>

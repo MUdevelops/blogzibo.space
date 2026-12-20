@@ -69,13 +69,24 @@ const maps={posts:[],categories:[],pages:[]}
 for(const p of index){
 const d=live.find(a=>a.canonicalURL===root+p)
 const group=d?'posts':p.startsWith('/categories/')?'categories':'pages'
-maps[group].push('<url><loc>'+root+p+'</loc>'+(d?'<lastmod>'+d.updatedAt+'</lastmod>':'')+'</url>')}
+maps[group].push('<url><loc>'+root+p+'</loc>'+(d?'<lastmod>'+d.updatedAt+'</lastmod><image:image><image:loc>'+root+d.featuredImage+'</image:loc></image:image>':'')+'</url>')}
 assert.equal(maps.posts.length,live.length)
+for(const d of live){
+const path=new URL(d.canonicalURL).pathname
+assert(index.includes(path)&&graph.get('/articles/').includes(path),path)
+const html=load(read('dist'+path+'index.html'))
+const data=JSON.parse(html('script[type="application/ld+json"]').first().html())['@graph']
+const article=data.find(x=>x['@type']==='BlogPosting')
+assert(article.url===d.canonicalURL&&article.image===root+d.featuredImage&&article.publisher['@id']===root+'/#organization')
+assert(html('meta[property="og:image:alt"]').attr('content')===d.featuredImageAlt)
+assert(data.some(x=>x['@type']==='BreadcrumbList'&&x.itemListElement.at(-1).item===d.canonicalURL))
+}
+
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n',ns=' xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
 let ix=''
 for(const [name,rows] of Object.entries(maps)){
 const file='sitemap-'+name+'.xml'
-write('dist/'+file,xml+'<urlset'+ns+'>'+rows.join('\n')+'</urlset>')
+write('dist/'+file,xml+'<urlset'+ns+(name==='posts'?' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"':'')+'>'+rows.join('\n')+'</urlset>')
 ix+='<sitemap><loc>'+root+'/'+file+'</loc></sitemap>'}
 write('dist/sitemap.xml',xml+'<sitemapindex'+ns+'>'+ix+'</sitemapindex>')
 for(const f of fs.readdirSync('dist'))if(/^sitemap-(index|\d+)\.xml$/.test(f))fs.unlinkSync('dist/'+f)

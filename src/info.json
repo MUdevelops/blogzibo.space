@@ -1,0 +1,46 @@
+{
+  "about": [
+    "About Blogzibo",
+    "Blogzibo is a digital discovery magazine for people who want to understand a tool before adopting it. Start with a small project, inspect the result and decide whether it fits your work. Our guides span software, learning, the web and creative work."
+  ],
+  "authors/blogzibo": [
+    "Blogzibo editorial desk",
+    "Blogzibo uses an organization byline for collective editorial work. We develop examples, compare them with linked documentation and distinguish product descriptions from hands-on reports."
+  ],
+  "contact": [
+    "Contact Blogzibo",
+    "Send a question, pitch or correction through the public project tracker. Include the article URL, your question and any primary source. Issues are public. Leave out passwords, account details and private documents."
+  ],
+  "editorial": [
+    "Editorial policy",
+    "We choose problems with a concrete reader outcome. A publishable guide needs a useful example, sources for factual claims and an explicit limit or failure case. We use AI assistance for research, writing and artwork. Illustrations are conceptual. Documentation-based evaluations are labeled."
+  ],
+  "fact-checking": [
+    "Fact-checking policy",
+    "We check technical claims against primary documentation and distinguish examples from measured results. A demonstration using invented sample data says nothing about typical performance. Conflicting evidence or a changed interface warrants another review."
+  ],
+  "corrections": [
+    "Corrections policy",
+    "Report an error with the exact passage, its URL and supporting evidence. We check reports against the named source, correct affected instructions and change the update date for material revisions. Significant corrections should include a note explaining the change."
+  ],
+  "privacy": [
+    "Privacy policy",
+    "Reading does not require an account. Search runs in your browser using a downloaded index. The host receives web requests including IP addresses and browser information. Theme preferences stay in local storage. External sites such as GitHub apply their own policies when you follow a link. Contact us through the public tracker for general questions without disclosing sensitive data."
+  ],
+  "terms": [
+    "Terms and conditions",
+    "Use the guides for learning and verify instructions for your environment. Keep backups before changing files or settings. Third-party software and datasets have their own terms. Link to the original page when sharing an excerpt. Contact the editorial desk before republishing full articles."
+  ],
+  "cookies": [
+    "Cookie policy",
+    "Blogzibo stores the selected theme under bz in browser local storage. Clearing site data resets it. The static search uses a local index. Hosting services may set operational cookies. Advertising is disabled in this release."
+  ],
+  "advertising": [
+    "Advertising disclosure",
+    "Display advertising is disabled in this release. Ad placements are reserved for clearly labeled advertising. An advertiser cannot purchase a favorable conclusion or influence which limitations appear in an article."
+  ],
+  "affiliate": [
+    "Affiliate disclosure",
+    "This edition contains no paid affiliate links. Any future commission-bearing recommendations must carry a disclosure alongside the relevant link. Product references identify the sources for each guide."
+  ]
+}

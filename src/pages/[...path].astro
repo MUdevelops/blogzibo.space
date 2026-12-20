@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro'
+import Card from '../components/Card.astro'
+import {posts,cats,url,root} from '../lib'
+import info from '../info.json'
+export async function getStaticPaths(){
+ const all=await posts()
+ const routes:Record<string,string>={articles:'All articles',latest:'Latest articles',featured:'Featured articles','editors-picks':'Editor’s picks',categories:'Categories',collections:'Topic collections',search:'Search',sitemap:'HTML sitemap'}
+ for(const [k,v] of Object.entries(info))routes[k]=v[0]
+ for(const c of cats.filter(c=>all.some(p=>p.data.category===c.slug))){routes['categories/'+c.slug]=c.name;routes['collections/'+c.topic]=c.collection}
+ return Object.entries(routes).map(([path,title])=>({params:{path},props:{path,title,routes}}))
+}
+const {path,title,routes}=Astro.props
+const all=await posts()
+const infoText=Object.entries(info).find(([k])=>k===path)?.[1][1]
+const group=path.split('/')[0]
+const list=all.filter(p=>path==='sitemap'||path==='articles'||path==='latest'||(path==='featured'&&p.data.featured)||(path==='editors-picks'&&p.data.tags.includes('pick'))||path==='categories/'+p.data.category||path==='collections/'+cats.find(c=>c.slug===p.data.category)?.topic)
+const links=Object.entries(routes).filter(([k])=>path==='sitemap'?k!==path:k.startsWith(group+'/')&&path===group)
+---
+<Base title={title} desc={infoText?.slice(0,156)||title+' from Blogzibo. Browse practical digital guides, worked examples and original discoveries.'} hide={['search','latest','sitemap'].includes(path)} schema={list.length?[{'@type':'ItemList',itemListElement:list.map((p,i)=>({'@type':'ListItem',position:i+1,url:root+url(p),name:p.data.title}))}]:[]}>
+<div class="intro"><small>Blogzibo / {group}</small><h1>{title}</h1></div>
+{infoText&&<div class="prose"><p>{infoText}</p><p><a href="https://github.com/MUdevelops/blogzibo.space/issues">Open the public contact desk ↗</a></p><a href="/authors/blogzibo/">Editorial desk</a> · <a href="/articles/">Read all articles</a></div>}
+{links.length>0&&<section class="topics">{links.map(([k,v])=><a href={'/'+k+'/'}>{v} ↗</a>)}</section>}
+{list.length>0&&<div class="cards">{list.map(p=><Card p={p}/>)}</div>}
+{path==='search'&&<div><div class="searchbox" id="find"></div><p>Try “CSV”, “audio” or “browser”. <a href="/articles/">Browse all articles →</a></p>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css"/><script is:inline src="/pagefind/pagefind-ui.js"></script><script is:inline>if(window.PagefindUI)new PagefindUI({element:'#find',showImages:false,showSubResults:true})</script></div>}
+</Base>

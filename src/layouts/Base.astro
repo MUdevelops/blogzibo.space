@@ -1,0 +1,35 @@
+---
+import '@fontsource-variable/space-grotesk/index.css'
+import '@fontsource-variable/dm-sans/index.css'
+import '../styles/site.css'
+import {root} from '../lib'
+const {title,desc,image='/art/0.webp',schema=[],hide=false}=Astro.props
+const canonical=root+Astro.url.pathname
+const name=title+' · Blogzibo'
+const pub=import.meta.env.PUBLIC_ADSENSE||'ca-pub-7803836323354380'
+---
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{name}</title><meta name="description" content={desc}/><link rel="canonical" href={canonical}/>
+{hide&&<meta name="robots" content="noindex,follow"/>}
+<link rel="icon" href="/icon.svg"/><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="Blogzibo"/>
+<meta name="google-adsense-account" content={pub}/>
+<meta property="og:type" content={schema.some((s:any)=>s['@type']==='BlogPosting')?'article':'website'}/>
+<meta property="og:title" content={name}/><meta property="og:description" content={desc}/><meta property="og:url" content={canonical}/><meta property="og:image" content={root+image}/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={name}/><meta name="twitter:description" content={desc}/><meta name="twitter:image" content={root+image}/>
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'Organization',name:'Blogzibo',url:root},...schema]}).replaceAll('<','\\u003c')}/>
+<script is:inline>try{document.documentElement.dataset.mode=localStorage.bz||'light'}catch{}</script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap flex items-center justify-between"><a href="/" class="brand"><img src="/icon.svg" width="36" height="36" alt=""/>Blogzibo</a>
+<nav id="nav"><a href="/latest/">Latest</a><a href="/categories/">Categories</a><a href="/collections/">Collections</a><a href="/editors-picks/">Editor’s picks</a><a href="/about/">About</a></nav>
+<div class="flex items-center gap-3"><a class="search" aria-label="Search" href="/search/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg><span>Search</span></a><button id="mode" aria-label="Toggle light or dark mode">◐</button><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button></div></div></header>
+<main class="wrap" id="main"><slot/></main>
+<footer><div class="wrap"><a class="brand" href="/">✦ Blogzibo</a><p>Discover Something New Every Day</p><div class="links">{Object.entries({articles:'All articles',featured:'Featured',about:'About',contact:'Contact',editorial:'Editorial policy','fact-checking':'Fact-checking',corrections:'Corrections',privacy:'Privacy',terms:'Terms',cookies:'Cookies',advertising:'Advertising',affiliate:'Affiliate disclosure',sitemap:'Site map'}).map(([k,v])=><a href={'/'+k+'/'}>{v}</a>)}<a href="/rss.xml">RSS</a></div></div></footer>
+<script is:inline>
+document.querySelector('#mode').onclick=()=>{const d=document.documentElement.dataset;d.mode=d.mode==='dark'?'light':'dark';try{localStorage.bz=d.mode}catch{}}
+document.querySelector('#menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',String(document.querySelector('nav').classList.toggle('open')))
+</script>
+<script is:inline define:vars={{pub}}>
+function launch(){const slots=document.querySelectorAll('.adsbygoogle');if(!slots.length||window.bzLoaded||window.blogziboAdsConsent!==true)return;window.bzLoaded=true;const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+pub;document.head.append(s);slots.forEach(()=>{(window.adsbygoogle=window.adsbygoogle||[]).push({})})}window.addEventListener('blogzibo-consent',launch);launch()
+</script></body></html>
+

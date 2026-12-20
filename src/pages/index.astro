@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro'
+import Card from '../components/Card.astro'
+import Ad from '../components/Ad.astro'
+import {cats,posts,url,root} from '../lib'
+const all=await posts()
+const pick=(i:number)=>all.filter(a=>a.data.category===cats[i].slug)
+const lead=pick(0).find(p=>p.data.featured)??all[0]
+const d=lead.data
+const used=new Set([lead.id])
+const groups=[['Latest discoveries',[1,2,3]],['Editor’s picks',[4,5,6]],['AI tools & workflows',[0,8,9]],['Useful websites',[1,10,7]],['Technology explained',[2,11,8]],['Digital solutions',[3,5,9]]] as const
+---
+<Base title="The Digital Discovery Space" desc="Explore useful websites, AI workflows and practical technology guides with worked examples." schema={[{'@type':'WebSite',name:'Blogzibo',url:root},{'@type':'Blog',name:'Blogzibo',url:root}]}>
+<div class="strip">{cats.map(c=><a href={'/categories/'+c.slug+'/'}>{c.short}</a>)}</div>
+<Ad slotName="HEADER"/>
+<a class="hero" href={url(lead)}><div><small>✦ &nbsp; Featured discovery &nbsp; / &nbsp; AI tools</small><h1>{d.title}</h1><p>{d.description}</p><span class="pill">Read the story &nbsp; ↗</span></div><img width="378" height="333" fetchpriority="high" src={d.featuredImage} alt={d.featuredImageAlt}/></a>
+{groups.map(([name,idx],i)=>{
+const list=idx.map(n=>pick(n).find(a=>!used.has(a.id))).filter(a=>a!==undefined)
+list.forEach(a=>used.add(a.id))
+return list.length>0&&<section class:list={{rows:i===1||i===4}}><div class="sectionhead"><h2>{name}</h2><a href={i===1?'/editors-picks/':i===0?'/latest/':'/categories/'+cats[idx[0]].slug+'/'}>Explore ↗</a></div><div class="cards">{list.map(p=><Card p={p}/>)}</div>{i===0&&<Ad slotName="HOME"/>}</section>})}
+<section><h2>Explore collections</h2><div class="topics">{cats.slice(0,4).map(c=><a href={'/collections/'+c.topic+'/'}>{c.collection} ↗</a>)}</div></section>
+</Base>

@@ -1,0 +1,6 @@
+---
+const {slotName}=Astro.props
+const id=import.meta.env['PUBLIC_AD_'+slotName]
+const publisher=import.meta.env.PUBLIC_ADSENSE||'ca-pub-7803836323354380'
+---
+{import.meta.env.PROD&&import.meta.env.PUBLIC_ADS_ENABLED==='true'&&/^\d+$/.test(id)&&<aside class="ad">Advertisement<ins class="adsbygoogle" style="display:block" data-ad-client={publisher} data-ad-slot={id} data-ad-format="auto"></ins></aside>}

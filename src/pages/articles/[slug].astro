@@ -1,0 +1,39 @@
+---
+import {render} from 'astro:content'
+import Base from '../../layouts/Base.astro'
+import Ad from '../../components/Ad.astro'
+import Card from '../../components/Card.astro'
+import {cats,posts,url,minutes,date,root,type Post} from '../../lib'
+export async function getStaticPaths(){return (await posts()).map(p=>({params:{slug:p.data.slug},props:{p}}))}
+const {p}=Astro.props as {p:Post}
+const {Content,headings}=await render(p)
+const d=p.data
+const cat=cats.find(a=>a.slug===d.category)!
+const all=await posts()
+const siblings=all.filter(a=>a.data.category===cat.slug)
+const i=siblings.findIndex(a=>a.id===p.id)
+const score=(a:Post)=>Number(d.relatedArticles.includes(a.data.slug))*8+Number(a.data.category===cat.slug)*4+d.tags.filter(t=>a.data.tags.includes(t)).length
+const related=all.filter(a=>a.id!==p.id&&score(a)>0).sort((a,b)=>score(b)-score(a)).slice(0,3)
+const crumbs=[['Home','/'],[cat.short,'/categories/'+cat.slug+'/'],[d.title,url(p)]]
+---
+<Base title={d.title} desc={d.description} image={d.featuredImage} schema={[{'@type':'BlogPosting',headline:d.title,description:d.description,datePublished:d.publishedAt,dateModified:d.updatedAt,image:root+d.featuredImage,author:{'@type':'Organization',name:d.author,url:root+'/authors/blogzibo/'},mainEntityOfPage:d.canonicalURL},{'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,path],j)=>({'@type':'ListItem',position:j+1,name,item:root+path}))}]}>
+<progress aria-label="Reading progress" value="0" max="1"></progress>
+<div class="crumbs">{crumbs.map(([name,path],j)=>j<2?<a href={path}>{name} / </a>:name)}</div>
+<article data-pagefind-body>
+<div class="intro"><small data-pagefind-filter="Category">{cat.short}</small><h1>{d.title}</h1><p>{d.excerpt}</p><div>By <a href="/authors/blogzibo/">Blogzibo</a> · {date(d.publishedAt)} · Updated {date(d.updatedAt)} · {minutes(p)} min read</div></div>
+<div class="reading"><aside><img width="378" height="333" alt={d.featuredImageAlt} src={d.featuredImage}/><strong>On this page</strong>{headings.filter(h=>h.depth===2).map(h=><a href={'#'+h.slug}>{h.text}</a>)}<Ad slotName="SIDEBAR"/></aside>
+<div class="prose"><Content/><Ad slotName="BODY"/>
+<div data-pagefind-ignore><h2>Sources & further reading</h2>{d.sources.map(s=><a class="source" href={s} rel="noopener noreferrer">{new URL(s).hostname} · {new URL(s).pathname.replaceAll('/',' ')} ↗</a>)}<p><a href={'/collections/'+cat.topic+'/'}>Explore {cat.collection} →</a></p>
+<button id="share">Share article ↗</button> <button id="copy">Copy link</button>
+<p><a href="/authors/blogzibo/">Blogzibo</a> publishes practical guides to digital tools. <a href="/corrections/">Report a correction</a>.</p>
+{[siblings[i-1],siblings[i+1]].map((a,j)=>a&&<a class="source" href={url(a)}>{j?'Next':'Previous'} · {a.data.title}</a>)}</div></div></div></article>
+<Ad slotName="END"/><section><h2>Related reading</h2><div class="cards">{related.map(a=><Card p={a}/>)}</div></section>
+<script>
+const bar=document.querySelector('progress')!
+addEventListener('scroll',()=>bar.value=scrollY/Math.max(1,document.querySelector('article')!.getBoundingClientRect().bottom+scrollY-innerHeight),{passive:true})
+async function copy(el:HTMLElement,v:string){try{await navigator.clipboard.writeText(v);el.innerText='Copied'}catch{prompt('Copy this text',v)}}
+const link=document.getElementById('copy')!
+link.onclick=()=>copy(link,location.href)
+document.getElementById('share')!.onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}).catch(()=>{}):link.click()
+document.querySelectorAll('pre').forEach(e=>{const b=document.createElement('button');b.innerText='Copy code';e.before(b);b.onclick=()=>copy(b,e.innerText)})
+</script></Base>

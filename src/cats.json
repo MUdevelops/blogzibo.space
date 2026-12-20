@@ -1,0 +1,242 @@
+[
+  {
+    "name": "AI Tools and Applications",
+    "short": "AI tools",
+    "slug": "ai-tools",
+    "alt": "Robot in studio headphones",
+    "topics": [
+      "AI automation",
+      "prompt testing",
+      "meeting summaries",
+      "document extraction",
+      "image generation",
+      "voice transcription",
+      "assistant memory",
+      "local models",
+      "AI video editing",
+      "model evaluation"
+    ],
+    "collection": "Working with data",
+    "topic": "data"
+  },
+  {
+    "name": "Hidden and Useful Websites",
+    "short": "Useful sites",
+    "slug": "useful-sites",
+    "alt": "Browser window and green cursor",
+    "topics": [
+      "Google Trends",
+      "Internet Archive",
+      "Openverse",
+      "Project Gutenberg",
+      "Datawrapper",
+      "Photopea",
+      "Excalidraw",
+      "Wikimedia Commons",
+      "Our World in Data",
+      "OpenStreetMap"
+    ],
+    "collection": "Tools for creators",
+    "topic": "creators"
+  },
+  {
+    "name": "Technology Explained",
+    "short": "Tech explained",
+    "slug": "tech-explained",
+    "alt": "Exploded microchip",
+    "topics": [
+      "browser storage",
+      "HTTP caching",
+      "OLED displays",
+      "USB hubs",
+      "eSIM transfers",
+      "DNS resolution",
+      "video compression",
+      "Wi-Fi roaming",
+      "solid state drives",
+      "screen refresh rates"
+    ],
+    "collection": "Browser essentials",
+    "topic": "browsers"
+  },
+  {
+    "name": "Digital Problems and Solutions",
+    "short": "Fixes",
+    "slug": "fixes",
+    "alt": "Coiled red cable",
+    "topics": [
+      "missing web images",
+      "blurry screens",
+      "stuck print queues",
+      "slow page loads",
+      "muted browser tabs",
+      "broken PDF previews",
+      "spreadsheet encoding",
+      "calendar time zones",
+      "cloud sync conflicts",
+      "external monitor detection"
+    ],
+    "collection": "Learn by building",
+    "topic": "practice"
+  },
+  {
+    "name": "Software and App Reviews",
+    "short": "Reviews",
+    "slug": "reviews",
+    "alt": "Transparent cassette player",
+    "topics": [
+      "Audacity",
+      "OBS Studio",
+      "VLC",
+      "Krita",
+      "Inkscape",
+      "LibreOffice Calc",
+      "Blender",
+      "Darktable",
+      "Shotcut",
+      "HandBrake"
+    ],
+    "collection": "Working with data",
+    "topic": "data"
+  },
+  {
+    "name": "Productivity and Automation",
+    "short": "Productivity",
+    "slug": "productivity",
+    "alt": "Mint desk timer",
+    "topics": [
+      "file organization",
+      "CSV imports",
+      "calendar batching",
+      "task delegation",
+      "email rules",
+      "recurring checklists",
+      "document templates",
+      "meeting agendas",
+      "spreadsheet validation",
+      "keyboard shortcuts"
+    ],
+    "collection": "Tools for creators",
+    "topic": "creators"
+  },
+  {
+    "name": "Digital Skills and Careers",
+    "short": "Careers",
+    "slug": "careers",
+    "alt": "Pencil beside yellow stairs",
+    "topics": [
+      "data portfolios",
+      "technical interviews",
+      "career case studies",
+      "code review",
+      "remote onboarding",
+      "design critiques",
+      "technical writing",
+      "job descriptions",
+      "skill matrices",
+      "peer mentoring"
+    ],
+    "collection": "Browser essentials",
+    "topic": "browsers"
+  },
+  {
+    "name": "Online Business and Side Hustles",
+    "short": "Business",
+    "slug": "business",
+    "alt": "Blue shopping basket",
+    "topics": [
+      "freelance briefs",
+      "digital downloads",
+      "product demos",
+      "customer research",
+      "service packaging",
+      "proposal writing",
+      "client handoff",
+      "creator newsletters",
+      "online course pilots",
+      "shop catalogs"
+    ],
+    "collection": "Learn by building",
+    "topic": "practice"
+  },
+  {
+    "name": "Programming and Web Development",
+    "short": "Development",
+    "slug": "development",
+    "alt": "Two angle bracket keycaps",
+    "topics": [
+      "TypeScript unions",
+      "HTML disclosures",
+      "Python paths",
+      "CSS grid",
+      "JavaScript dates",
+      "SVG icons",
+      "Astro content",
+      "React state",
+      "Git branches",
+      "SQLite queries"
+    ],
+    "collection": "Working with data",
+    "topic": "data"
+  },
+  {
+    "name": "Internet Privacy and Cybersecurity",
+    "short": "Privacy",
+    "slug": "privacy",
+    "alt": "Metal padlock",
+    "topics": [
+      "browser history",
+      "site permissions",
+      "shared computers",
+      "photo metadata",
+      "account recovery",
+      "location sharing",
+      "cloud sharing links",
+      "app permissions",
+      "tracking protection",
+      "device backups"
+    ],
+    "collection": "Tools for creators",
+    "topic": "creators"
+  },
+  {
+    "name": "Free Learning Resources",
+    "short": "Learning",
+    "slug": "learning",
+    "alt": "Stack of mint books",
+    "topics": [
+      "MDN exercises",
+      "Python tutorials",
+      "SQL practice",
+      "GitHub Skills",
+      "freeCodeCamp",
+      "Khan Academy",
+      "MIT OpenCourseWare",
+      "OpenStax",
+      "language exchanges",
+      "public data labs"
+    ],
+    "collection": "Browser essentials",
+    "topic": "browsers"
+  },
+  {
+    "name": "Digital Discoveries and Innovation",
+    "short": "Discovery",
+    "slug": "discovery",
+    "alt": "Prism splitting light",
+    "topics": [
+      "color perception",
+      "creative coding",
+      "interactive maps",
+      "open astronomy",
+      "digital museums",
+      "public domain art",
+      "accessible games",
+      "sound archives",
+      "3D scanning",
+      "virtual exhibits"
+    ],
+    "collection": "Learn by building",
+    "topic": "practice"
+  }
+]

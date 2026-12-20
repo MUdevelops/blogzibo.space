@@ -11,8 +11,8 @@ secondaryKeywords: ["Recover the right address", "Bracket a change"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/1.webp"
-featuredImageAlt: "Browser window and green cursor"
+featuredImage: "/art/wayback-machine-old-page.webp"
+featuredImageAlt: "Golden clock with a reverse arrow"
 canonicalURL: "https://blogzibo.space/articles/wayback-machine-old-page/"
 sources: ["https://help.archive.org/help/using-the-wayback-machine/"]
 featured: false

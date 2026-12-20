@@ -11,8 +11,8 @@ secondaryKeywords: ["Start with four entries", "Compare your solution"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/10.webp"
-featuredImageAlt: "Stack of mint books"
+featuredImage: "/art/python-dictionary-practice-exercise.webp"
+featuredImageAlt: "An index card box with violet dividers"
 canonicalURL: "https://blogzibo.space/articles/python-dictionary-practice-exercise/"
 sources: ["https://docs.python.org/3/tutorial/datastructures.html"]
 featured: false

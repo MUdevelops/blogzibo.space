@@ -11,8 +11,8 @@ secondaryKeywords: ["Choose a visible landmark", "Look for a false difference"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/11.webp"
-featuredImageAlt: "Prism splitting light"
+featuredImage: "/art/nasa-worldview-compare-dates.webp"
+featuredImageAlt: "Satellite illuminating Earth"
 canonicalURL: "https://blogzibo.space/articles/nasa-worldview-compare-dates/"
 sources: ["https://worldview.earthdata.nasa.gov/"]
 featured: false

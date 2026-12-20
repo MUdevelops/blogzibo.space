@@ -11,8 +11,8 @@ secondaryKeywords: ["Listen before correcting", "Choose the constraint"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/4.webp"
-featuredImageAlt: "Transparent cassette player"
+featuredImage: "/art/audacity-normalize-vs-amplify.webp"
+featuredImageAlt: "Gold record against violet"
 canonicalURL: "https://blogzibo.space/articles/audacity-normalize-vs-amplify/"
 sources: ["https://manual.audacityteam.org/man/normalize.html"]
 featured: false

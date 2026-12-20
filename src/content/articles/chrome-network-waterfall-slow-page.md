@@ -11,8 +11,8 @@ secondaryKeywords: ["Record a repeatable load", "Read two different delays"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/3.webp"
-featuredImageAlt: "Coiled red cable"
+featuredImage: "/art/chrome-network-waterfall-slow-page.webp"
+featuredImageAlt: "An hourglass with lime sand"
 canonicalURL: "https://blogzibo.space/articles/chrome-network-waterfall-slow-page/"
 sources: ["https://developer.chrome.com/docs/devtools/network/overview/"]
 featured: false

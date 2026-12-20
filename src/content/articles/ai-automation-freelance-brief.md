@@ -11,8 +11,8 @@ secondaryKeywords: ["Describe the work item", "Define the handoff"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/7.webp"
-featuredImageAlt: "Blue shopping basket"
+featuredImage: "/art/ai-automation-freelance-brief.webp"
+featuredImageAlt: "A blank project brief on a clipboard"
 canonicalURL: "https://blogzibo.space/articles/ai-automation-freelance-brief/"
 sources: ["https://www.upwork.com/research/upwork-monthly-hiring-insights-august-2026"]
 featured: true

@@ -11,8 +11,8 @@ secondaryKeywords: ["Start with a short list", "Resolve an old exception"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/9.webp"
-featuredImageAlt: "Metal padlock"
+featuredImage: "/art/firefox-microphone-permissions-review.webp"
+featuredImageAlt: "A blue microphone with a power switch"
 canonicalURL: "https://blogzibo.space/articles/firefox-microphone-permissions-review/"
 sources: ["https://support.mozilla.org/en-US/kb/how-manage-your-camera-and-microphone-permissions"]
 featured: false

@@ -35,3 +35,10 @@ main{min-height:55vh}.searchbox{min-height:30vh;--pagefind-ui-background:var(--b
 @media(max-width:700px){.brand{font-size:26px}.brand img{width:29px}.search span{display:none}.search{padding:9px}.hero,.cards,.topics,.reading{grid-template-columns:1fr}.hero img{height:245px;grid-row:1}.hero>div{padding:24px}.hero small{font-size:11px}.strip{min-height:56px}.reading{gap:20px}.reading aside img{width:100%;max-height:290px;object-fit:cover}.intro{margin:28px 0}.intro p,.prose{font-size:17px}.sectionhead{gap:8px}.sectionhead a{font-size:13px}.topics{gap:12px}section{margin:38px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .reading>*,.prose,pre{min-width:0;max-width:100%}.intro,.crumbs,.reading,h1{overflow-wrap:anywhere}@media(max-width:700px){.reading{grid-template-columns:minmax(0,1fr)}}
+
+body{position:relative;isolation:isolate}
+body::before{content:"";position:absolute;inset:0 0 auto;height:clamp(660px,72vw,1260px);background:url('/art/paper.webp') center top/100% 100% no-repeat;mask-image:linear-gradient(black 60%,transparent);z-index:-1;pointer-events:none}
+[data-mode=dark] body::before{filter:invert(1) hue-rotate(180deg);opacity:.32}
+.reading aside img{height:auto}
+.card img{aspect-ratio:1.5}
+@media(max-width:700px){body::before{background-size:auto 100%;background-position:left top}}

@@ -11,8 +11,8 @@ secondaryKeywords: ["Build a three-message test", "Give the model an escape rout
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/0.webp"
-featuredImageAlt: "Robot in studio headphones"
+featuredImage: "/art/ai-automation-test-cases.webp"
+featuredImageAlt: "A coral envelope with a steel gear"
 canonicalURL: "https://blogzibo.space/articles/ai-automation-test-cases/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

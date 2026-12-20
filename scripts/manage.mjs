@@ -40,6 +40,9 @@ write('editorial/report.json',JSON.stringify(report,null,2))
 console.log(report)
 if(cmd==='audit'){
 const paths=fs.readdirSync('dist',{recursive:true}).map(p=>p.replaceAll('\\','/')).filter(p=>p.endsWith('index.html'))
+const art=new Set()
+for(const d of live){const bytes=readImage(d.featuredImage);assert(!art.has(bytes),'Duplicate cover '+d.slug);art.add(bytes)}
+function readImage(src){return fs.readFileSync('dist'+src,'base64')}
 const graph=new Map(),index=[],metas=[]
 for(const f of paths){
 const $=load(read('dist/'+f))
@@ -50,6 +53,8 @@ const title=$('title').text(),description=$('meta[name=description]').attr('cont
 assert(title&&description,path)
 metas.push({title,description})
 if(!$('meta[name=robots]').attr('content')?.includes('noindex'))index.push(path)
+const onPage=new Set()
+$('img[src]').each((_,el)=>{const src=$(el).attr('src');const key=readImage(src);assert(!onPage.has(key),'Repeated image '+src+' on '+path);onPage.add(key)})
 $('img').each((_,e)=>{assert($(e).attr('alt')!==undefined,path);assert(fs.existsSync('dist'+$(e).attr('src')),path)})
 $('script[type="application/ld+json"]').each((_,e)=>{JSON.parse($(e).html())})
 const links=[]
@@ -75,7 +80,7 @@ ix+='<sitemap><loc>'+root+'/'+file+'</loc></sitemap>'}
 write('dist/sitemap.xml',xml+'<sitemapindex'+ns+'>'+ix+'</sitemapindex>')
 for(const f of fs.readdirSync('dist'))if(/^sitemap-(index|\d+)\.xml$/.test(f))fs.unlinkSync('dist/'+f)
 for(const f of ['rss.xml','404.html','pagefind/pagefind-ui.js','.htaccess','robots.txt'])assert(fs.existsSync('dist/'+f),f)
-write('editorial/audit.json',JSON.stringify({pages:paths.length,indexable:index.length,articles:live.length,brokenInternalLinks:0,orphans:0,duplicateMetadata:0,missingAltAttributes:0},null,2))
+write('editorial/audit.json',JSON.stringify({pages:paths.length,indexable:index.length,articles:live.length,brokenInternalLinks:0,orphans:0,duplicateMetadata:0,missingAltAttributes:0,uniqueArticleImages:art.size,repeatedImages:0},null,2))
 console.log('Verified',paths.length,'pages',index.length,'indexable')
 }
 }else throw Error('Use validate, audit, report, category or new')

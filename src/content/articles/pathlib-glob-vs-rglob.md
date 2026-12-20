@@ -11,8 +11,8 @@ secondaryKeywords: ["Build a predictable folder tree", "Print the matches"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/8.webp"
-featuredImageAlt: "Two angle bracket keycaps"
+featuredImage: "/art/pathlib-glob-vs-rglob.webp"
+featuredImageAlt: "Yellow folders on a branching stand"
 canonicalURL: "https://blogzibo.space/articles/pathlib-glob-vs-rglob/"
 sources: ["https://docs.python.org/3/library/pathlib.html"]
 featured: false

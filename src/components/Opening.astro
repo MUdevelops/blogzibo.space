@@ -1,0 +1,31 @@
+<div class="opening" aria-hidden="true" hidden>
+  <div class="signature"><div class="flare"></div><div class="word"><b>Blogzibo</b></div></div>
+  <div class="tag">The Digital Discovery Space</div>
+</div>
+<script is:inline>
+(()=>{
+ const el=document.currentScript.previousElementSibling
+ try{
+  if(location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('bz-opening'))return
+  sessionStorage.setItem('bz-opening','seen')
+ }catch{return}
+ el.hidden=false
+ const events=['pointerdown','keydown','wheel','touchstart']
+ function end(){el.remove();events.forEach(k=>window.removeEventListener(k,end))}
+ events.forEach(k=>window.addEventListener(k,end,{once:true,passive:true}))
+ el.addEventListener('animationend',e=>{if(e.target===el)end()})
+ setTimeout(end,1700)
+})()
+</script>
+<style>
+.opening:not([hidden]){display:grid;place-content:center;position:fixed;inset:0;z-index:10;isolation:isolate;background:radial-gradient(ellipse at 45% 50%,#332863,#17152b 65%);color:#fff;animation:unveil .44s 1s cubic-bezier(.65,0,.25,1) both;cursor:pointer}
+.signature{display:flex;align-items:center;justify-content:center;gap:.7rem;font-size:clamp(44px,10vw,104px)}
+.flare{width:1.38em;height:1.38em;background:url('/art/spark.webp') center/contain no-repeat;mix-blend-mode:screen;animation:spark .84s cubic-bezier(.16,1,.3,1) both}
+.word{overflow:hidden}.word b{display:block;font:700 1em/1.24 'Space Grotesk Variable',sans-serif;letter-spacing:-.065em;padding-right:.08em;animation:rise .57s .12s cubic-bezier(.2,.9,.28,1) both}
+.tag{text-align:center;text-transform:uppercase;letter-spacing:.2em;font-size:clamp(10px,1.4vw,15px);font-weight:700;color:#dfff85;margin-top:1.15em;animation:arrive .38s .33s both}
+@keyframes rise{from{transform:translateY(108%)}}
+@keyframes spark{from{transform:rotate(-62deg) scale(.2);opacity:0}70%{transform:rotate(5deg) scale(1.07)}}
+@keyframes arrive{from{opacity:0;transform:translateY(8px)}}
+@keyframes unveil{to{clip-path:inset(0 0 100% 0);opacity:0}from{clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){.opening:not([hidden]){display:none}}
+</style>

@@ -11,8 +11,8 @@ secondaryKeywords: ["Keep quantities separate", "Make blanks meaningful"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/0.webp"
-featuredImageAlt: "Robot in studio headphones"
+featuredImage: "/art/ai-product-data-extraction.webp"
+featuredImageAlt: "A barcode scanner reading a product box"
 canonicalURL: "https://blogzibo.space/articles/ai-product-data-extraction/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

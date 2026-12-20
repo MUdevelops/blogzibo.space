@@ -11,8 +11,8 @@ secondaryKeywords: ["Write a before and after", "Offer three checks"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/6.webp"
-featuredImageAlt: "Pencil beside yellow stairs"
+featuredImage: "/art/pull-request-description-example.webp"
+featuredImageAlt: "Chrome binoculars on orange"
 canonicalURL: "https://blogzibo.space/articles/pull-request-description-example/"
 sources: ["https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"]
 featured: false

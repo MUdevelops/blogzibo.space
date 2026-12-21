@@ -1,3 +1,4 @@
+import {existsSync} from 'node:fs'
 import {getCollection,type CollectionEntry} from 'astro:content'
 export {default as cats} from './cats.json'
 export type Post=CollectionEntry<'articles'>
@@ -8,3 +9,5 @@ export const url=(p:Post)=>'/articles/'+p.data.slug+'/'
 export const date=(d:Date)=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
 export const minutes=(p:Post)=>Math.max(1,Math.ceil((p.body||'').split(/\s+/).length/200))
 export const root='https://blogzibo.space'
+
+export const image=(slug:string)=>existsSync(`public/blog-images/${slug}.webp`)?`/blog-images/${slug}.webp`:'/blank.svg'

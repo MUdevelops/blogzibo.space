@@ -3,7 +3,7 @@ import {render} from 'astro:content'
 import Base from '../../layouts/Base.astro'
 import Ad from '../../components/Ad.astro'
 import Card from '../../components/Card.astro'
-import {cats,posts,url,minutes,date,root,type Post} from '../../lib'
+import {cats,posts,url,minutes,date,root,image,type Post} from '../../lib'
 export async function getStaticPaths(){return (await posts()).map(p=>({params:{slug:p.data.slug},props:{p}}))}
 const {p}=Astro.props as {p:Post}
 const {Content,headings}=await render(p)
@@ -21,7 +21,7 @@ const crumbs=[['Home','/'],[cat.short,'/categories/'+cat.slug+'/'],[d.title,url(
 <div class="crumbs">{crumbs.map(([name,path],j)=>j<2?<a href={path}>{name} / </a>:name)}</div>
 <article data-pagefind-body>
 <div class="intro"><small data-pagefind-filter="Category">{cat.short}</small><h1>{d.title}</h1><p>{d.excerpt}</p><div>By <a href="/authors/blogzibo/">Blogzibo</a> · {date(d.publishedAt)} · Updated {date(d.updatedAt)} · {minutes(p)} min read</div></div>
-<div class="reading"><aside><img width="378" height="333" alt={d.featuredImageAlt} src={d.featuredImage}/><strong>On this page</strong>{headings.filter(h=>h.depth===2).map(h=><a href={'#'+h.slug}>{h.text}</a>)}<Ad slotName="SIDEBAR"/></aside>
+<div class="reading"><aside><img width="378" height="333" alt={d.featuredImageAlt} src={image(d.slug)}/><strong>On this page</strong>{headings.filter(h=>h.depth===2).map(h=><a href={'#'+h.slug}>{h.text}</a>)}<Ad slotName="SIDEBAR"/></aside>
 <div class="prose"><Content/><Ad slotName="BODY"/>
 <div data-pagefind-ignore><h2>Sources & further reading</h2>{d.sources.map(s=><a class="source" href={s} rel="noopener noreferrer">{new URL(s).hostname} · {new URL(s).pathname.replaceAll('/',' ')} ↗</a>)}<p><a href={'/collections/'+cat.topic+'/'}>Explore {cat.collection} →</a></p>
 <button id="share">Share article ↗</button> <button id="copy">Copy link</button>

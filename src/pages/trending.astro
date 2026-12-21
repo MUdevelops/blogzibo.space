@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro'
+import {cats,image} from '../lib'
+import {trending} from '../trending'
+const total=trending.reduce((n,g)=>n+g.items.length,0)
+---
+<Base title="Trending topics" desc="Upcoming Blogzibo guides on AI, apps, privacy, careers and development, grouped by category." hide={true}>
+<div class="intro"><h1>Trending topics</h1><p>{total} guides on our writing list. Open a category to browse.</p></div>
+{trending.map(g=><details class="tg"><summary>{cats.find(c=>c.slug===g.category)?.name} ({g.items.length})</summary>
+<div class="tl">{g.items.map(t=><div><img loading="lazy" width="378" height="333" src={image(t.slug)} alt=""/><h3>{t.title}</h3></div>)}</div></details>)}
+</Base>
+<style>
+.tg{border-bottom:1px solid #8884;padding:1rem 0}summary{cursor:pointer;font-weight:700;font-size:1.25rem}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1.25rem;margin-top:1rem}
+.tl img{width:100%;height:auto;aspect-ratio:378/333;object-fit:cover}
+</style>

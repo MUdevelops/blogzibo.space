@@ -54,7 +54,7 @@ assert(title&&description,path)
 metas.push({title,description})
 if(!$('meta[name=robots]').attr('content')?.includes('noindex'))index.push(path)
 const onPage=new Set()
-$('img[src]').each((_,el)=>{const src=$(el).attr('src');const key=readImage(src);assert(!onPage.has(key),'Repeated image '+src+' on '+path);onPage.add(key)})
+$('img[src]').each((_,el)=>{const src=$(el).attr('src');if(src==='/blank.svg')return;const key=readImage(src);assert(!onPage.has(key),'Repeated image '+src+' on '+path);onPage.add(key)})
 $('img').each((_,e)=>{assert($(e).attr('alt')!==undefined,path);assert(fs.existsSync('dist'+$(e).attr('src')),path)})
 $('script[type="application/ld+json"]').each((_,e)=>{JSON.parse($(e).html())})
 const links=[]

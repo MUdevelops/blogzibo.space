@@ -1,6 +1,6 @@
 ---
-import {url,cats,minutes,image,type Post} from '../lib'
+import {url,cats,minutes,image,imageSrcSet,type Post} from '../lib'
 const {p}=Astro.props as {p:Post}
 const d=p.data
 ---
-<a class="card" href={url(p)}><img loading="lazy" width="378" height="333" src={image(d.slug)} alt={d.featuredImageAlt}/><div><small>{cats.find(c=>c.slug===d.category)?.short} · {minutes(p)} min</small><h3>{d.title}</h3></div></a>
+<a class="card" href={url(p)}><img loading="lazy" width="378" height="333" src={image(d.slug)} srcset={imageSrcSet(d.slug)} sizes="(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 378px" alt={d.featuredImageAlt}/><div><small>{cats.find(c=>c.slug===d.category)?.short} · {minutes(p)} min</small><h3>{d.title}</h3></div></a>

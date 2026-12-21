@@ -11,7 +11,7 @@ secondaryKeywords: ["Define a small contract", "Run this on a sample"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/5.webp"
+featuredImage: "/blog-images/csv-header-validation-python.webp"
 featuredImageAlt: "Mint desk timer"
 canonicalURL: "https://blogzibo.space/articles/csv-header-validation-python/"
 sources: ["https://docs.python.org/3/library/csv.html"]

@@ -32,7 +32,7 @@ For a first pass, use a small sample of voice transcription work with names and 
 
 Test the workflow with keyboard-only navigation, readable labels, sufficient contrast and plain-language instructions. Do not use color as the only signal. Offer a text alternative for visual or audio material and check that the same task can be completed without a pointer or sound.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **voice transcription**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

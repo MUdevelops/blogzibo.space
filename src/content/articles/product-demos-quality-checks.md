@@ -32,7 +32,7 @@ For a first pass, use a one-page product demos brief for a clearly defined custo
 
 Write down three acceptance checks: completeness, correctness and usability. Check the result against the source, try one edge case and ask another person to follow the instructions without extra explanation. If a check fails, record the failure and fix that cause before scaling up.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **product demos**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

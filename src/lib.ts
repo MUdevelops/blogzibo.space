@@ -11,3 +11,6 @@ export const minutes=(p:Post)=>Math.max(1,Math.ceil((p.body||'').split(/\s+/).le
 export const root='https://blogzibo.space'
 
 export const image=(slug:string)=>existsSync(`public/blog-images/${slug}.webp`)?`/blog-images/${slug}.webp`:'/blank.svg'
+export const imageSrcSet=(slug:string)=>existsSync(`public/blog-images/${slug}-480.webp`)
+ ? `/blog-images/${slug}-480.webp 480w, /blog-images/${slug}-800.webp 800w, /blog-images/${slug}-1200.webp 1200w`
+ : undefined

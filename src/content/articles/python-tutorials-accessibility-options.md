@@ -32,7 +32,7 @@ For a first pass, use a 20-minute Python tutorials exercise with one prediction 
 
 Open the app or service settings and check text size, captions, keyboard controls, focus visibility and reduced-motion options where relevant. Test an option with the real task, then document the setting so it can be restored or shared with a teammate.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **Python tutorials**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

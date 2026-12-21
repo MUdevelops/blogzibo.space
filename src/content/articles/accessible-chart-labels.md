@@ -11,7 +11,7 @@ secondaryKeywords: ["Start with the legend hidden", "Test a crossing"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/accessible-chart-labels.webp"
+featuredImage: "/blog-images/accessible-chart-labels.webp"
 featuredImageAlt: "Three chart bars distinguished by stripes and dots"
 canonicalURL: "https://blogzibo.space/articles/accessible-chart-labels/"
 sources: ["https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"]

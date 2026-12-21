@@ -11,7 +11,7 @@ secondaryKeywords: ["Write a decision sentence", "Budget a short meeting"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/decision-meeting-agenda-template.webp"
+featuredImage: "/blog-images/decision-meeting-agenda-template.webp"
 featuredImageAlt: "Desk calendar with a red check"
 canonicalURL: "https://blogzibo.space/articles/decision-meeting-agenda-template/"
 sources: ["https://www.atlassian.com/team-playbook/plays/daci"]

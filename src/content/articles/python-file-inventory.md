@@ -11,7 +11,7 @@ secondaryKeywords: ["Start with one folder", "Try a preview"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/python-file-inventory.webp"
+featuredImage: "/blog-images/python-file-inventory.webp"
 featuredImageAlt: "Yellow folders in a lavender tray"
 canonicalURL: "https://blogzibo.space/articles/python-file-inventory/"
 sources: ["https://docs.python.org/3/library/pathlib.html"]

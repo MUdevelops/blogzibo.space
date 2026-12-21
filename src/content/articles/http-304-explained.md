@@ -11,7 +11,7 @@ secondaryKeywords: ["Follow one image request", "Separate transfer from latency"
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/3.webp"
+featuredImage: "/blog-images/http-304-explained.webp"
 featuredImageAlt: "A red coiled cable for data transfer"
 canonicalURL: "https://blogzibo.space/articles/http-304-explained/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/304"]

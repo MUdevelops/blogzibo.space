@@ -32,7 +32,7 @@ For a first pass, use one test account or device and the exact location sharing 
 
 Assign one owner for the input, one reviewer for the result and a named place to record decisions. Agree on file names and what counts as complete before work starts. Keep a short change log so the next person can see what was tried and why.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **location sharing team workflow**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

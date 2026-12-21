@@ -11,7 +11,7 @@ secondaryKeywords: ["Start with the intended use", "Build a credit record"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/11.webp"
+featuredImage: "/blog-images/openverse-image-credit.webp"
 featuredImageAlt: "A glass prism splitting light into colors"
 canonicalURL: "https://blogzibo.space/articles/openverse-image-credit/"
 sources: ["https://openverse.org/", "https://make.wordpress.org/openverse/welcome/"]

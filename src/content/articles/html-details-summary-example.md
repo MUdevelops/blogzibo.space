@@ -11,7 +11,7 @@ secondaryKeywords: ["Pick the right content", "Try a keyboard-friendly example"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/html-details-summary-example.webp"
+featuredImage: "/blog-images/html-details-summary-example.webp"
 featuredImageAlt: "A browser disclosure button with a downward arrow"
 canonicalURL: "https://blogzibo.space/articles/html-details-summary-example/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details"]

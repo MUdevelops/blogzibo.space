@@ -11,7 +11,7 @@ secondaryKeywords: ["Write the outline", "Add a useful link"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/10.webp"
+featuredImage: "/blog-images/mdn-html-beginner-project.webp"
 featuredImageAlt: "Stack of mint books"
 canonicalURL: "https://blogzibo.space/articles/mdn-html-beginner-project/"
 sources: ["https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"]

@@ -11,7 +11,7 @@ secondaryKeywords: ["Separate three goals", "Inspect the selection first"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/9.webp"
+featuredImage: "/blog-images/firefox-history-vs-cookies.webp"
 featuredImageAlt: "Metal padlock"
 canonicalURL: "https://blogzibo.space/articles/firefox-history-vs-cookies/"
 sources: ["https://support.mozilla.org/en-US/kb/delete-browsing-search-download-history-firefox"]

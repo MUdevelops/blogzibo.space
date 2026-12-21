@@ -11,7 +11,7 @@ secondaryKeywords: ["Choose one decision", "Look beyond the peak"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/1.webp"
+featuredImage: "/blog-images/google-trends-keyword-comparison.webp"
 featuredImageAlt: "Browser window and green cursor"
 canonicalURL: "https://blogzibo.space/articles/google-trends-keyword-comparison/"
 sources: ["https://developers.google.com/search/docs/monitor-debug/trends-start"]

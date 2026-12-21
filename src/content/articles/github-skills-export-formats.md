@@ -32,7 +32,7 @@ For a first pass, use a 20-minute GitHub Skills exercise with one prediction and
 
 Make a copy of the source project before exporting. Select a format based on what the recipient needs to do next: edit, print, play or archive. Reopen the exported file in a separate viewer and inspect dimensions, text, timing and metadata before sending it.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **GitHub Skills**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

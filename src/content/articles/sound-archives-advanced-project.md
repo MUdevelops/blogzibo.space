@@ -32,7 +32,7 @@ For a first pass, use one sound archives item with its original source, date and
 
 Build one complete path from input to finished output, then add one realistic failure case. Document assumptions, permissions and recovery steps. A useful advanced project is not a bigger demo; it is a workflow that another person can run, inspect and repair.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **sound archives**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

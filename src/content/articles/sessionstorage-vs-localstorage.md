@@ -11,7 +11,7 @@ secondaryKeywords: ["Choose a lifetime", "Try a harmless experiment"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/2.webp"
+featuredImage: "/blog-images/sessionstorage-vs-localstorage.webp"
 featuredImageAlt: "Exploded microchip"
 canonicalURL: "https://blogzibo.space/articles/sessionstorage-vs-localstorage/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"]

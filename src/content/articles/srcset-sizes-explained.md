@@ -11,7 +11,7 @@ secondaryKeywords: ["Do the rough calculation", "Describe the actual column"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/srcset-sizes-explained.webp"
+featuredImage: "/blog-images/srcset-sizes-explained.webp"
 featuredImageAlt: "Three instant photo frames of different sizes"
 canonicalURL: "https://blogzibo.space/articles/srcset-sizes-explained/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"]

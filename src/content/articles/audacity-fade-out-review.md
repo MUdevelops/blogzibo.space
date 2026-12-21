@@ -11,7 +11,7 @@ secondaryKeywords: ["When a simple fade fits", "When to use more control"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/4.webp"
+featuredImage: "/blog-images/audacity-fade-out-review.webp"
 featuredImageAlt: "Transparent cassette player"
 canonicalURL: "https://blogzibo.space/articles/audacity-fade-out-review/"
 sources: ["https://manual.audacityteam.org/man/fades.html"]

@@ -32,7 +32,7 @@ For a first pass, use a short LibreOffice Calc project that can be exported and 
 
 Do not start with a large project or change every default setting. Use a short sample, keep the source file and test one output before committing to a workflow. If the interface feels confusing, return to the primary documentation and complete one task at a time.
 
-Turn that into a short record with four fields: **input**, **action**, **expected result**, and **observed result**. Add an owner and a date if the task will be repeated. This is more useful than a vague note such as “looks good,” because another person can repeat the same check and see where results differ.
+For **LibreOffice Calc beginner mistakes**, make the check concrete: save the starting input, name the one action being tested, write the expected result before running it, and capture the observed result verbatim. Include the product or browser version when it can change the outcome. This record turns a vague “looks good” into evidence another person can repeat.
 
 ## A worked check
 

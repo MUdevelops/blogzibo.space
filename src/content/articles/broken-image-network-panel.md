@@ -11,7 +11,7 @@ secondaryKeywords: ["Find the request", "Distinguish two failures"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/broken-image-network-panel.webp"
+featuredImage: "/blog-images/broken-image-network-panel.webp"
 featuredImageAlt: "A magnifying glass over a cracked frame"
 canonicalURL: "https://blogzibo.space/articles/broken-image-network-panel/"
 sources: ["https://developer.chrome.com/docs/devtools/network/overview/"]

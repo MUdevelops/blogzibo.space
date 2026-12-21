@@ -11,7 +11,7 @@ secondaryKeywords: ["Choose a narrow question", "Show your reasoning"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/6.webp"
+featuredImage: "/blog-images/data-analyst-portfolio-case-study.webp"
 featuredImageAlt: "Pencil beside yellow stairs"
 canonicalURL: "https://blogzibo.space/articles/data-analyst-portfolio-case-study/"
 sources: ["https://ourworldindata.org/how-to-use-our-world-in-data"]

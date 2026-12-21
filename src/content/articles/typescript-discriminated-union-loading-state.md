@@ -11,7 +11,7 @@ secondaryKeywords: ["Why two flags get awkward", "Try the three states"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/8.webp"
+featuredImage: "/blog-images/typescript-discriminated-union-loading-state.webp"
 featuredImageAlt: "Two angle bracket keycaps"
 canonicalURL: "https://blogzibo.space/articles/typescript-discriminated-union-loading-state/"
 sources: ["https://www.typescriptlang.org/docs/handbook/2/narrowing.html"]

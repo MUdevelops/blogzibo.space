@@ -11,7 +11,7 @@ secondaryKeywords: ["Make a tiny reproduction", "Check the dialect"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/csv-commas-inside-quotes.webp"
+featuredImage: "/blog-images/csv-commas-inside-quotes.webp"
 featuredImageAlt: "Purple quotation marks on mint"
 canonicalURL: "https://blogzibo.space/articles/csv-commas-inside-quotes/"
 sources: ["https://docs.python.org/3/library/csv.html"]

@@ -11,7 +11,7 @@ secondaryKeywords: ["Use one obvious entry point", "Run a clean extraction"]
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/7.webp"
+featuredImage: "/blog-images/digital-download-delivery-checklist.webp"
 featuredImageAlt: "Blue shopping basket"
 canonicalURL: "https://blogzibo.space/articles/digital-download-delivery-checklist/"
 sources: ["https://docs.python.org/3/library/zipfile.html"]

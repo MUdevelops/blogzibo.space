@@ -11,8 +11,8 @@ secondaryKeywords: ["Put one uncertain line in the test", "Compare the answer wi
 author: "Blogzibo"
 publishedAt: "2026-12-20"
 updatedAt: "2026-12-20"
-featuredImage: "/art/0.webp"
-featuredImageAlt: "Robot in studio headphones"
+featuredImage: "/blog-images/ai-meeting-summary-prompt.webp"
+featuredImageAlt: "A notebook of meeting notes becomes a clear AI summary checklist"
 canonicalURL: "https://blogzibo.space/articles/ai-meeting-summary-prompt/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: true

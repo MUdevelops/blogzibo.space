@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/client-handoff-time-saving-techniques.webp"
-featuredImageAlt: "Original editorial illustration for client handoff"
+featuredImageAlt: "Editorial illustration for Time-saving techniques for client handoff"
 canonicalURL: "https://blogzibo.space/articles/client-handoff-time-saving-techniques/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

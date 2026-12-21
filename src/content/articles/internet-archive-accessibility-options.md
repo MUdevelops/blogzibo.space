@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/internet-archive-accessibility-options.webp"
-featuredImageAlt: "Original editorial illustration for Internet Archive"
+featuredImageAlt: "Editorial illustration for Accessibility options to check in Internet Archive"
 canonicalURL: "https://blogzibo.space/articles/internet-archive-accessibility-options/"
 sources: ["https://help.archive.org/help/wayback-machine-general-information/"]
 featured: false

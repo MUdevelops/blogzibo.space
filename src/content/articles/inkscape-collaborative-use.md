@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/inkscape-collaborative-use.webp"
-featuredImageAlt: "Original editorial illustration for Inkscape"
+featuredImageAlt: "Editorial illustration for Use Inkscape with a collaborator: a practical workflow"
 canonicalURL: "https://blogzibo.space/articles/inkscape-collaborative-use/"
 sources: ["https://inkscape-manuals.readthedocs.io/en/latest/"]
 featured: false

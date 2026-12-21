@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/local-models-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for local models"
+featuredImageAlt: "Editorial illustration for local models, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/local-models-first-principles/"
 sources: ["https://huggingface.co/docs/transformers/main/index"]
 featured: false

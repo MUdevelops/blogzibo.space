@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/openstax-alternatives.webp"
-featuredImageAlt: "Original editorial illustration for OpenStax"
+featuredImageAlt: "Editorial illustration for Alternatives to OpenStax: a practical comparison"
 canonicalURL: "https://blogzibo.space/articles/openstax-alternatives/"
 sources: ["https://openstax.org/"]
 featured: false

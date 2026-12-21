@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/freelance-briefs-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for freelance briefs"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for freelance briefs"
 canonicalURL: "https://blogzibo.space/articles/freelance-briefs-setup-checklist/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/meeting-agendas-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for meeting agendas"
+featuredImageAlt: "Editorial illustration for Build an advanced project with meeting agendas"
 canonicalURL: "https://blogzibo.space/articles/meeting-agendas-advanced-project/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

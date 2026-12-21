@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/browser-history-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for browser history"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for browser history"
 canonicalURL: "https://blogzibo.space/articles/browser-history-setup-checklist/"
 sources: ["https://support.mozilla.org/en-US/kb/delete-browsing-search-download-history-firefox"]
 featured: false

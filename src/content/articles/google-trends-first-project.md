@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/google-trends-first-project.webp"
-featuredImageAlt: "Original editorial illustration for Google Trends"
+featuredImageAlt: "Editorial illustration for A first project using Google Trends"
 canonicalURL: "https://blogzibo.space/articles/google-trends-first-project/"
 sources: ["https://support.google.com/trends/answer/4359550?hl=en"]
 featured: false

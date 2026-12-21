@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/esim-transfers-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for eSIM transfers"
+featuredImageAlt: "Editorial illustration for Alternative approaches to eSIM transfers: how to choose"
 canonicalURL: "https://blogzibo.space/articles/esim-transfers-alternative-approaches/"
 sources: ["https://support.apple.com/en-us/118669"]
 featured: false

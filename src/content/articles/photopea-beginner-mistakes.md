@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/photopea-beginner-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for Photopea"
+featuredImageAlt: "Editorial illustration for Beginner mistakes to avoid with Photopea"
 canonicalURL: "https://blogzibo.space/articles/photopea-beginner-mistakes/"
 sources: ["https://www.photopea.com/learn/"]
 featured: false

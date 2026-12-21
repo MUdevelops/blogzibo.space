@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/data-portfolios-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for data portfolios"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for data portfolios"
 canonicalURL: "https://blogzibo.space/articles/data-portfolios-setup-checklist/"
 sources: ["https://www.careeronestop.org/"]
 featured: false

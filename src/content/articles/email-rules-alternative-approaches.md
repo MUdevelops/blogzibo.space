@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/email-rules-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for email rules"
+featuredImageAlt: "Editorial illustration for Alternative approaches to email rules: how to choose"
 canonicalURL: "https://blogzibo.space/articles/email-rules-alternative-approaches/"
 sources: ["https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook"]
 featured: false

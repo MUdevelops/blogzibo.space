@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/ai-automation-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for AI automation"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for AI automation"
 canonicalURL: "https://blogzibo.space/articles/ai-automation-setup-checklist/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

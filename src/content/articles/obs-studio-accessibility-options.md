@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/obs-studio-accessibility-options.webp"
-featuredImageAlt: "Original editorial illustration for OBS Studio"
+featuredImageAlt: "Editorial illustration for Accessibility options to check in OBS Studio"
 canonicalURL: "https://blogzibo.space/articles/obs-studio-accessibility-options/"
 sources: ["https://obsproject.com/kb/quick-start-guide"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/python-tutorials-accessibility-options.webp"
-featuredImageAlt: "Original editorial illustration for Python tutorials"
+featuredImageAlt: "Editorial illustration for Accessibility options to check in Python tutorials"
 canonicalURL: "https://blogzibo.space/articles/python-tutorials-accessibility-options/"
 sources: ["https://docs.python.org/3/tutorial/"]
 featured: false

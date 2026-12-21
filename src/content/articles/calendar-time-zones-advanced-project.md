@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/calendar-time-zones-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for calendar time zones"
+featuredImageAlt: "Editorial illustration for Build an advanced project with calendar time zones"
 canonicalURL: "https://blogzibo.space/articles/calendar-time-zones-advanced-project/"
 sources: ["https://support.google.com/calendar/answer/37064?co=GENIE.Platform%3DDesktop.&hl=en"]
 featured: false

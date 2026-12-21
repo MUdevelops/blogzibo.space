@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/github-skills-export-formats.webp"
-featuredImageAlt: "Original editorial illustration for GitHub Skills"
+featuredImageAlt: "Editorial illustration for Choose an export format in GitHub Skills"
 canonicalURL: "https://blogzibo.space/articles/github-skills-export-formats/"
 sources: ["https://skills.github.com/"]
 featured: false

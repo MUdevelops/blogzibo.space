@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/freecodecamp-collaborative-use.webp"
-featuredImageAlt: "Original editorial illustration for freeCodeCamp"
+featuredImageAlt: "Editorial illustration for Use freeCodeCamp with a collaborator: a practical workflow"
 canonicalURL: "https://blogzibo.space/articles/freecodecamp-collaborative-use/"
 sources: ["https://www.freecodecamp.org/learn/"]
 featured: false

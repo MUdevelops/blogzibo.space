@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/ai-automation-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for AI automation"
+featuredImageAlt: "Editorial illustration for AI automation, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/ai-automation-first-principles/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

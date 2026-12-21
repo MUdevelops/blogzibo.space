@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/photopea-accessibility-options.webp"
-featuredImageAlt: "Original editorial illustration for Photopea"
+featuredImageAlt: "Editorial illustration for Accessibility options to check in Photopea"
 canonicalURL: "https://blogzibo.space/articles/photopea-accessibility-options/"
 sources: ["https://www.photopea.com/learn/"]
 featured: false

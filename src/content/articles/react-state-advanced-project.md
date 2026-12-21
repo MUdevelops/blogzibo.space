@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/react-state-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for React state"
+featuredImageAlt: "Editorial illustration for Build an advanced project with React state"
 canonicalURL: "https://blogzibo.space/articles/react-state-advanced-project/"
 sources: ["https://react.dev/learn/managing-state"]
 featured: false

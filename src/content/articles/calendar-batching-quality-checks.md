@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/calendar-batching-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for calendar batching"
+featuredImageAlt: "Editorial illustration for How to check calendar batching results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/calendar-batching-quality-checks/"
 sources: ["https://support.google.com/calendar/answer/37064?co=GENIE.Platform%3DDesktop.&hl=en"]
 featured: false

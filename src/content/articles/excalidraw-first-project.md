@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/excalidraw-first-project.webp"
-featuredImageAlt: "Original editorial illustration for Excalidraw"
+featuredImageAlt: "Editorial illustration for A first project using Excalidraw"
 canonicalURL: "https://blogzibo.space/articles/excalidraw-first-project/"
 sources: ["https://docs.excalidraw.com/"]
 featured: false

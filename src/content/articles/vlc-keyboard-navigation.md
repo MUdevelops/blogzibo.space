@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/vlc-keyboard-navigation.webp"
-featuredImageAlt: "Original editorial illustration for VLC"
+featuredImageAlt: "Editorial illustration for Test keyboard navigation in VLC"
 canonicalURL: "https://blogzibo.space/articles/vlc-keyboard-navigation/"
 sources: ["https://docs.videolan.me/vlc-user/desktop/3.0/en/index.html"]
 featured: false

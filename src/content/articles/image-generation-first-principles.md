@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/image-generation-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for image generation"
+featuredImageAlt: "Editorial illustration for image generation, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/image-generation-first-principles/"
 sources: ["https://platform.openai.com/docs/guides/images"]
 featured: false

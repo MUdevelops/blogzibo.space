@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/oled-displays-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for OLED displays"
+featuredImageAlt: "Editorial illustration for How to check OLED displays results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/oled-displays-quality-checks/"
 sources: ["https://www.samsung.com/us/support/answer/ANS00062957/"]
 featured: false

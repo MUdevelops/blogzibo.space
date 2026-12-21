@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/career-case-studies-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for career case studies"
+featuredImageAlt: "Editorial illustration for How to check career case studies results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/career-case-studies-quality-checks/"
 sources: ["https://www.careeronestop.org/"]
 featured: false

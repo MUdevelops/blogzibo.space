@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/missing-web-images-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for missing web images"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for missing web images"
 canonicalURL: "https://blogzibo.space/articles/missing-web-images-setup-checklist/"
 sources: ["https://developer.chrome.com/docs/devtools/network/overview"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/task-delegation-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for task delegation"
+featuredImageAlt: "Editorial illustration for Common task delegation mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/task-delegation-common-mistakes/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

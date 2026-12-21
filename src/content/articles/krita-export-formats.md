@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/krita-export-formats.webp"
-featuredImageAlt: "Original editorial illustration for Krita"
+featuredImageAlt: "Editorial illustration for Choose an export format in Krita"
 canonicalURL: "https://blogzibo.space/articles/krita-export-formats/"
 sources: ["https://docs.krita.org/en/user_manual.html"]
 featured: false

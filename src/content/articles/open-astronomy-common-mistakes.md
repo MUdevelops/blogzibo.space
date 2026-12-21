@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/open-astronomy-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for open astronomy"
+featuredImageAlt: "Editorial illustration for Common open astronomy mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/open-astronomy-common-mistakes/"
 sources: ["https://worldview.earthdata.nasa.gov/"]
 featured: false

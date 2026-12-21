@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/sound-archives-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for sound archives"
+featuredImageAlt: "Editorial illustration for Build an advanced project with sound archives"
 canonicalURL: "https://blogzibo.space/articles/sound-archives-advanced-project/"
 sources: ["https://www.loc.gov/audio/"]
 featured: false

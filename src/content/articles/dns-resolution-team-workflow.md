@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/dns-resolution-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for DNS resolution"
+featuredImageAlt: "Editorial illustration for A clear team workflow for DNS resolution"
 canonicalURL: "https://blogzibo.space/articles/dns-resolution-team-workflow/"
 sources: ["https://www.cloudflare.com/learning/dns/what-is-dns/"]
 featured: false

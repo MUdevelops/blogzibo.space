@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/document-extraction-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for document extraction"
+featuredImageAlt: "Editorial illustration for Alternative approaches to document extraction: how to choose"
 canonicalURL: "https://blogzibo.space/articles/document-extraction-alternative-approaches/"
 sources: ["https://ai.google.dev/gemini-api/docs/structured-output"]
 featured: false

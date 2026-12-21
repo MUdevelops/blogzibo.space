@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/http-caching-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for HTTP caching"
+featuredImageAlt: "Editorial illustration for HTTP caching, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/http-caching-first-principles/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/browser-storage-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for browser storage"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for browser storage"
 canonicalURL: "https://blogzibo.space/articles/browser-storage-setup-checklist/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/openverse-keyboard-navigation.webp"
-featuredImageAlt: "Original editorial illustration for Openverse"
+featuredImageAlt: "Editorial illustration for Test keyboard navigation in Openverse"
 canonicalURL: "https://blogzibo.space/articles/openverse-keyboard-navigation/"
 sources: ["https://docs.openverse.org/"]
 featured: false

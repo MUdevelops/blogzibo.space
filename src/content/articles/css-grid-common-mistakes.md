@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/css-grid-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for CSS grid"
+featuredImageAlt: "Editorial illustration for Common CSS grid mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/css-grid-common-mistakes/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/internet-archive-first-project.webp"
-featuredImageAlt: "Original editorial illustration for Internet Archive"
+featuredImageAlt: "Editorial illustration for A first project using Internet Archive"
 canonicalURL: "https://blogzibo.space/articles/internet-archive-first-project/"
 sources: ["https://help.archive.org/help/wayback-machine-general-information/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/sql-practice-keyboard-navigation.webp"
-featuredImageAlt: "Original editorial illustration for SQL practice"
+featuredImageAlt: "Editorial illustration for Test keyboard navigation in SQL practice"
 canonicalURL: "https://blogzibo.space/articles/sql-practice-keyboard-navigation/"
 sources: ["https://www.sqlite.org/lang.html"]
 featured: false

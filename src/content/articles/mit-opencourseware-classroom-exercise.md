@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/mit-opencourseware-classroom-exercise.webp"
-featuredImageAlt: "Original editorial illustration for MIT OpenCourseWare"
+featuredImageAlt: "Editorial illustration for A short classroom exercise using MIT OpenCourseWare"
 canonicalURL: "https://blogzibo.space/articles/mit-opencourseware-classroom-exercise/"
 sources: ["https://ocw.mit.edu/"]
 featured: false

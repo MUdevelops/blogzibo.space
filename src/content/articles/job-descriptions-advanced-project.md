@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/job-descriptions-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for job descriptions"
+featuredImageAlt: "Editorial illustration for Build an advanced project with job descriptions"
 canonicalURL: "https://blogzibo.space/articles/job-descriptions-advanced-project/"
 sources: ["https://www.onetonline.org/"]
 featured: false

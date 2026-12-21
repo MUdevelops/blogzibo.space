@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/javascript-dates-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for JavaScript dates"
+featuredImageAlt: "Editorial illustration for Alternative approaches to JavaScript dates: how to choose"
 canonicalURL: "https://blogzibo.space/articles/javascript-dates-alternative-approaches/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/broken-pdf-previews-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for broken PDF previews"
+featuredImageAlt: "Editorial illustration for A clear team workflow for broken PDF previews"
 canonicalURL: "https://blogzibo.space/articles/broken-pdf-previews-team-workflow/"
 sources: ["https://support.mozilla.org/en-US/kb/view-pdf-files-firefox"]
 featured: false

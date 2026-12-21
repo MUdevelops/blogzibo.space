@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/remote-onboarding-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for remote onboarding"
+featuredImageAlt: "Editorial illustration for Alternative approaches to remote onboarding: how to choose"
 canonicalURL: "https://blogzibo.space/articles/remote-onboarding-alternative-approaches/"
 sources: ["https://www.careeronestop.org/"]
 featured: false

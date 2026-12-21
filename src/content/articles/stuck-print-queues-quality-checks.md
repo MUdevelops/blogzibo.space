@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/stuck-print-queues-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for stuck print queues"
+featuredImageAlt: "Editorial illustration for How to check stuck print queues results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/stuck-print-queues-quality-checks/"
 sources: ["https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-spooler-service-not-running-errors-in-windows"]
 featured: false

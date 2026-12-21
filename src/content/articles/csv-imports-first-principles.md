@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/csv-imports-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for CSV imports"
+featuredImageAlt: "Editorial illustration for CSV imports, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/csv-imports-first-principles/"
 sources: ["https://docs.python.org/3/library/csv.html"]
 featured: false

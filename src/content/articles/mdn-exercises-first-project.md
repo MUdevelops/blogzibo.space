@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/mdn-exercises-first-project.webp"
-featuredImageAlt: "Original editorial illustration for MDN exercises"
+featuredImageAlt: "Editorial illustration for A first project using MDN exercises"
 canonicalURL: "https://blogzibo.space/articles/mdn-exercises-first-project/"
 sources: ["https://developer.mozilla.org/en-US/docs/Learn_web_development"]
 featured: false

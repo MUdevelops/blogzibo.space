@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/site-permissions-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for site permissions"
+featuredImageAlt: "Editorial illustration for site permissions, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/site-permissions-first-principles/"
 sources: ["https://support.mozilla.org/en-US/kb/how-manage-your-camera-and-microphone-permissions"]
 featured: false

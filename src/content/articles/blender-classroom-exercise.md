@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/blender-classroom-exercise.webp"
-featuredImageAlt: "Original editorial illustration for Blender"
+featuredImageAlt: "Editorial illustration for A short classroom exercise using Blender"
 canonicalURL: "https://blogzibo.space/articles/blender-classroom-exercise/"
 sources: ["https://docs.blender.org/manual/en/latest/"]
 featured: false

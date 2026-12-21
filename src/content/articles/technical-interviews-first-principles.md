@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/technical-interviews-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for technical interviews"
+featuredImageAlt: "Editorial illustration for technical interviews, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/technical-interviews-first-principles/"
 sources: ["https://www.careeronestop.org/"]
 featured: false

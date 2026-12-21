@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/openverse-first-project.webp"
-featuredImageAlt: "Original editorial illustration for Openverse"
+featuredImageAlt: "Editorial illustration for A first project using Openverse"
 canonicalURL: "https://blogzibo.space/articles/openverse-first-project/"
 sources: ["https://docs.openverse.org/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/svg-icons-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for SVG icons"
+featuredImageAlt: "Editorial illustration for A clear team workflow for SVG icons"
 canonicalURL: "https://blogzibo.space/articles/svg-icons-team-workflow/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch"]
 featured: false

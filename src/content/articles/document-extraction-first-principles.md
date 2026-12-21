@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/document-extraction-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for document extraction"
+featuredImageAlt: "Editorial illustration for document extraction, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/document-extraction-first-principles/"
 sources: ["https://ai.google.dev/gemini-api/docs/structured-output"]
 featured: false

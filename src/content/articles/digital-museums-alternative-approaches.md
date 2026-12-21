@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/digital-museums-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for digital museums"
+featuredImageAlt: "Editorial illustration for Alternative approaches to digital museums: how to choose"
 canonicalURL: "https://blogzibo.space/articles/digital-museums-alternative-approaches/"
 sources: ["https://www.si.edu/openaccess"]
 featured: false

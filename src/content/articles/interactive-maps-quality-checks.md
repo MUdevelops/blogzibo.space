@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/interactive-maps-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for interactive maps"
+featuredImageAlt: "Editorial illustration for How to check interactive maps results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/interactive-maps-quality-checks/"
 sources: ["https://www.openstreetmap.org/about"]
 featured: false

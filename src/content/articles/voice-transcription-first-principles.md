@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/voice-transcription-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for voice transcription"
+featuredImageAlt: "Editorial illustration for voice transcription, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/voice-transcription-first-principles/"
 sources: ["https://platform.openai.com/docs/guides/speech-to-text"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/assistant-memory-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for assistant memory"
+featuredImageAlt: "Editorial illustration for assistant memory, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/assistant-memory-first-principles/"
 sources: ["https://platform.openai.com/docs/guides/conversation-state"]
 featured: false

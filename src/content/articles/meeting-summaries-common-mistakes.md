@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/meeting-summaries-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for meeting summaries"
+featuredImageAlt: "Editorial illustration for Common meeting summaries mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/meeting-summaries-common-mistakes/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

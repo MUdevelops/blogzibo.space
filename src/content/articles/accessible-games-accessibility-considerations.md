@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/accessible-games-accessibility-considerations.webp"
-featuredImageAlt: "Original editorial illustration for accessible games"
+featuredImageAlt: "Editorial illustration for Accessibility considerations for accessible games"
 canonicalURL: "https://blogzibo.space/articles/accessible-games-accessibility-considerations/"
 sources: ["https://www.w3.org/TR/WCAG22/"]
 featured: false

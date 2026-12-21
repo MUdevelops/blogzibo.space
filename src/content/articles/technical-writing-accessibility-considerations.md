@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/technical-writing-accessibility-considerations.webp"
-featuredImageAlt: "Original editorial illustration for technical writing"
+featuredImageAlt: "Editorial illustration for Accessibility considerations for technical writing"
 canonicalURL: "https://blogzibo.space/articles/technical-writing-accessibility-considerations/"
 sources: ["https://www.careeronestop.org/"]
 featured: false

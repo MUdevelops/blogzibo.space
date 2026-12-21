@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/design-critiques-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for design critiques"
+featuredImageAlt: "Editorial illustration for A clear team workflow for design critiques"
 canonicalURL: "https://blogzibo.space/articles/design-critiques-team-workflow/"
 sources: ["https://www.w3.org/TR/WCAG22/"]
 featured: false

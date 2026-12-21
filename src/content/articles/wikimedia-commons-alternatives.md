@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/wikimedia-commons-alternatives.webp"
-featuredImageAlt: "Original editorial illustration for Wikimedia Commons"
+featuredImageAlt: "Editorial illustration for Alternatives to Wikimedia Commons: a practical comparison"
 canonicalURL: "https://blogzibo.space/articles/wikimedia-commons-alternatives/"
 sources: ["https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"]
 featured: false

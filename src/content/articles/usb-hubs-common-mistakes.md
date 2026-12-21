@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/usb-hubs-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for USB hubs"
+featuredImageAlt: "Editorial illustration for Common USB hubs mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/usb-hubs-common-mistakes/"
 sources: ["https://www.usb.org/documents"]
 featured: false

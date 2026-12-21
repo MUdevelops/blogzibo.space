@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/project-gutenberg-export-formats.webp"
-featuredImageAlt: "Original editorial illustration for Project Gutenberg"
+featuredImageAlt: "Editorial illustration for Choose an export format in Project Gutenberg"
 canonicalURL: "https://blogzibo.space/articles/project-gutenberg-export-formats/"
 sources: ["https://www.gutenberg.org/help/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/prompt-testing-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for prompt testing"
+featuredImageAlt: "Editorial illustration for prompt testing, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/prompt-testing-first-principles/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

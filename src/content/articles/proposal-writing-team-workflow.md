@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/proposal-writing-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for proposal writing"
+featuredImageAlt: "Editorial illustration for A clear team workflow for proposal writing"
 canonicalURL: "https://blogzibo.space/articles/proposal-writing-team-workflow/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

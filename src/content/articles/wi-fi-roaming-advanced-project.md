@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/wi-fi-roaming-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for Wi-Fi roaming"
+featuredImageAlt: "Editorial illustration for Build an advanced project with Wi-Fi roaming"
 canonicalURL: "https://blogzibo.space/articles/wi-fi-roaming-advanced-project/"
 sources: ["https://www.wi-fi.org/discover-wi-fi/wi-fi-certified"]
 featured: false

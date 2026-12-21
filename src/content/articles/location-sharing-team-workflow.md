@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/location-sharing-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for location sharing"
+featuredImageAlt: "Editorial illustration for A clear team workflow for location sharing"
 canonicalURL: "https://blogzibo.space/articles/location-sharing-team-workflow/"
 sources: ["https://support.google.com/maps/answer/15437054?hl=en-AS"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/local-models-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for local models"
+featuredImageAlt: "Editorial illustration for Build an advanced project with local models"
 canonicalURL: "https://blogzibo.space/articles/local-models-advanced-project/"
 sources: ["https://huggingface.co/docs/transformers/main/index"]
 featured: false

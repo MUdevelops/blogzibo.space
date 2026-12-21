@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/code-review-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for code review"
+featuredImageAlt: "Editorial illustration for Common code review mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/code-review-common-mistakes/"
 sources: ["https://docs.github.com/en/pull-requests/reference/pull-request-reviews"]
 featured: false

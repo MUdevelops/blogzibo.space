@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/color-perception-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for color perception"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for color perception"
 canonicalURL: "https://blogzibo.space/articles/color-perception-setup-checklist/"
 sources: ["https://www.w3.org/TR/WCAG22/"]
 featured: false

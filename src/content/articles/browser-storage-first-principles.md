@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/browser-storage-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for browser storage"
+featuredImageAlt: "Editorial illustration for browser storage, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/browser-storage-first-principles/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"]
 featured: false

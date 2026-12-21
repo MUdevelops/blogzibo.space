@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/khan-academy-beginner-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for Khan Academy"
+featuredImageAlt: "Editorial illustration for Beginner mistakes to avoid with Khan Academy"
 canonicalURL: "https://blogzibo.space/articles/khan-academy-beginner-mistakes/"
 sources: ["https://www.khanacademy.org/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/shared-computers-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for shared computers"
+featuredImageAlt: "Editorial illustration for How to check shared computers results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/shared-computers-quality-checks/"
 sources: ["https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history"]
 featured: false

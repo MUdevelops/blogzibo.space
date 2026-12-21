@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/client-handoff-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for client handoff"
+featuredImageAlt: "Editorial illustration for client handoff, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/client-handoff-first-principles/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/app-permissions-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for app permissions"
+featuredImageAlt: "Editorial illustration for Build an advanced project with app permissions"
 canonicalURL: "https://blogzibo.space/articles/app-permissions-advanced-project/"
 sources: ["https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows"]
 featured: false

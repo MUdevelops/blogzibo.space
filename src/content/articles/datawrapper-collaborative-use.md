@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/datawrapper-collaborative-use.webp"
-featuredImageAlt: "Original editorial illustration for Datawrapper"
+featuredImageAlt: "Editorial illustration for Use Datawrapper with a collaborator: a practical workflow"
 canonicalURL: "https://blogzibo.space/articles/datawrapper-collaborative-use/"
 sources: ["https://academy.datawrapper.de/"]
 featured: false

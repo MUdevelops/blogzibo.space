@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/meeting-summaries-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for meeting summaries"
+featuredImageAlt: "Editorial illustration for meeting summaries, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/meeting-summaries-first-principles/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

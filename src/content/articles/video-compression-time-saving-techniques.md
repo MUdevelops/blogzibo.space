@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/video-compression-time-saving-techniques.webp"
-featuredImageAlt: "Original editorial illustration for video compression"
+featuredImageAlt: "Editorial illustration for Time-saving techniques for video compression"
 canonicalURL: "https://blogzibo.space/articles/video-compression-time-saving-techniques/"
 sources: ["https://support.google.com/youtube/answer/1722171"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/google-trends-accessibility-options.webp"
-featuredImageAlt: "Original editorial illustration for Google Trends"
+featuredImageAlt: "Editorial illustration for Accessibility options to check in Google Trends"
 canonicalURL: "https://blogzibo.space/articles/google-trends-accessibility-options/"
 sources: ["https://support.google.com/trends/answer/4359550?hl=en"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/assistant-memory-time-saving-techniques.webp"
-featuredImageAlt: "Original editorial illustration for assistant memory"
+featuredImageAlt: "Editorial illustration for Time-saving techniques for assistant memory"
 canonicalURL: "https://blogzibo.space/articles/assistant-memory-time-saving-techniques/"
 sources: ["https://platform.openai.com/docs/guides/conversation-state"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/slow-page-loads-common-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for slow page loads"
+featuredImageAlt: "Editorial illustration for Common slow page loads mistakes and how to avoid them"
 canonicalURL: "https://blogzibo.space/articles/slow-page-loads-common-mistakes/"
 sources: ["https://developer.chrome.com/docs/devtools/network/overview"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/image-generation-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for image generation"
+featuredImageAlt: "Editorial illustration for A clear team workflow for image generation"
 canonicalURL: "https://blogzibo.space/articles/image-generation-team-workflow/"
 sources: ["https://platform.openai.com/docs/guides/images"]
 featured: false

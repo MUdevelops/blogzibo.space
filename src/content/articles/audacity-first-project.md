@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/audacity-first-project.webp"
-featuredImageAlt: "Original editorial illustration for Audacity"
+featuredImageAlt: "Editorial illustration for A first project using Audacity"
 canonicalURL: "https://blogzibo.space/articles/audacity-first-project/"
 sources: ["https://manual.audacityteam.org/"]
 featured: false

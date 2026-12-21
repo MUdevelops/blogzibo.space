@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/document-templates-time-saving-techniques.webp"
-featuredImageAlt: "Original editorial illustration for document templates"
+featuredImageAlt: "Editorial illustration for Time-saving techniques for document templates"
 canonicalURL: "https://blogzibo.space/articles/document-templates-time-saving-techniques/"
 sources: ["https://support.google.com/docs/answer/148833?hl=en-en"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/creative-coding-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for creative coding"
+featuredImageAlt: "Editorial illustration for creative coding, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/creative-coding-first-principles/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial"]
 featured: false

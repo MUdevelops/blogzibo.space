@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/prompt-testing-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for prompt testing"
+featuredImageAlt: "Editorial illustration for How to check prompt testing results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/prompt-testing-quality-checks/"
 sources: ["https://ai.google.dev/gemini-api/docs/prompting-strategies"]
 featured: false

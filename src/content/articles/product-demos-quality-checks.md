@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/product-demos-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for product demos"
+featuredImageAlt: "Editorial illustration for How to check product demos results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/product-demos-quality-checks/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

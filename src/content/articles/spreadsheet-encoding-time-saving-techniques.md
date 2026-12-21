@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/spreadsheet-encoding-time-saving-techniques.webp"
-featuredImageAlt: "Original editorial illustration for spreadsheet encoding"
+featuredImageAlt: "Editorial illustration for Time-saving techniques for spreadsheet encoding"
 canonicalURL: "https://blogzibo.space/articles/spreadsheet-encoding-time-saving-techniques/"
 sources: ["https://support.microsoft.com/en-us/excel/functions/importtext-function"]
 featured: false

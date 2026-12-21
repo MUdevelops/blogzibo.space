@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/astro-content-accessibility-considerations.webp"
-featuredImageAlt: "Original editorial illustration for Astro content"
+featuredImageAlt: "Editorial illustration for Accessibility considerations for Astro content"
 canonicalURL: "https://blogzibo.space/articles/astro-content-accessibility-considerations/"
 sources: ["https://docs.astro.build/en/guides/content-collections/"]
 featured: false

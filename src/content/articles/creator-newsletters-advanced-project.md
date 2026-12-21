@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/creator-newsletters-advanced-project.webp"
-featuredImageAlt: "Original editorial illustration for creator newsletters"
+featuredImageAlt: "Editorial illustration for Build an advanced project with creator newsletters"
 canonicalURL: "https://blogzibo.space/articles/creator-newsletters-advanced-project/"
 sources: ["https://mailchimp.com/help/create-a-hosted-signup-form/"]
 featured: false

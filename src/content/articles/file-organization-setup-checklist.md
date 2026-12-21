@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/file-organization-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for file organization"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for file organization"
 canonicalURL: "https://blogzibo.space/articles/file-organization-setup-checklist/"
 sources: ["https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows"]
 featured: false

@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/voice-transcription-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for voice transcription"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for voice transcription"
 canonicalURL: "https://blogzibo.space/articles/voice-transcription-setup-checklist/"
 sources: ["https://platform.openai.com/docs/guides/speech-to-text"]
 featured: false

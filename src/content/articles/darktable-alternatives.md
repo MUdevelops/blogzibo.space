@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/darktable-alternatives.webp"
-featuredImageAlt: "Original editorial illustration for Darktable"
+featuredImageAlt: "Editorial illustration for Alternatives to Darktable: a practical comparison"
 canonicalURL: "https://blogzibo.space/articles/darktable-alternatives/"
 sources: ["https://docs.darktable.org/usermanual/development/en/"]
 featured: false

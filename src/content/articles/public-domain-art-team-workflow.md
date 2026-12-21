@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/public-domain-art-team-workflow.webp"
-featuredImageAlt: "Original editorial illustration for public domain art"
+featuredImageAlt: "Editorial illustration for A clear team workflow for public domain art"
 canonicalURL: "https://blogzibo.space/articles/public-domain-art-team-workflow/"
 sources: ["https://www.loc.gov/free-to-use/"]
 featured: false

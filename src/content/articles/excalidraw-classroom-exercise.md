@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/excalidraw-classroom-exercise.webp"
-featuredImageAlt: "Original editorial illustration for Excalidraw"
+featuredImageAlt: "Editorial illustration for A short classroom exercise using Excalidraw"
 canonicalURL: "https://blogzibo.space/articles/excalidraw-classroom-exercise/"
 sources: ["https://docs.excalidraw.com/"]
 featured: false

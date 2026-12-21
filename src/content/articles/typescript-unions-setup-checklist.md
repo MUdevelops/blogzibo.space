@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/typescript-unions-setup-checklist.webp"
-featuredImageAlt: "Original editorial illustration for TypeScript unions"
+featuredImageAlt: "Editorial illustration for A practical setup checklist for TypeScript unions"
 canonicalURL: "https://blogzibo.space/articles/typescript-unions-setup-checklist/"
 sources: ["https://www.typescriptlang.org/docs/handbook/2/narrowing.html"]
 featured: false

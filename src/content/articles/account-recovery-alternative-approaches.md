@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/account-recovery-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for account recovery"
+featuredImageAlt: "Editorial illustration for Alternative approaches to account recovery: how to choose"
 canonicalURL: "https://blogzibo.space/articles/account-recovery-alternative-approaches/"
 sources: ["https://accounts.google.com/signin/recovery"]
 featured: false

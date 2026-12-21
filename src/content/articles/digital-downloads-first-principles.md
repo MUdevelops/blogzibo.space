@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/digital-downloads-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for digital downloads"
+featuredImageAlt: "Editorial illustration for digital downloads, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/digital-downloads-first-principles/"
 sources: ["https://www.sba.gov/counseling/plan-your-business/"]
 featured: false

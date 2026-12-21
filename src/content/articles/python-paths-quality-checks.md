@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/python-paths-quality-checks.webp"
-featuredImageAlt: "Original editorial illustration for Python paths"
+featuredImageAlt: "Editorial illustration for How to check Python paths results before you rely on them"
 canonicalURL: "https://blogzibo.space/articles/python-paths-quality-checks/"
 sources: ["https://docs.python.org/3/library/pathlib.html"]
 featured: false

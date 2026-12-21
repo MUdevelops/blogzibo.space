@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/blurry-screens-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for blurry screens"
+featuredImageAlt: "Editorial illustration for blurry screens, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/blurry-screens-first-principles/"
 sources: ["https://support.microsoft.com/windows"]
 featured: false

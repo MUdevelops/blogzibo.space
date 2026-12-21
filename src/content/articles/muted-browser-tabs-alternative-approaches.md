@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/muted-browser-tabs-alternative-approaches.webp"
-featuredImageAlt: "Original editorial illustration for muted browser tabs"
+featuredImageAlt: "Editorial illustration for Alternative approaches to muted browser tabs: how to choose"
 canonicalURL: "https://blogzibo.space/articles/muted-browser-tabs-alternative-approaches/"
 sources: ["https://support.mozilla.org/en-US/kb/how-manage-your-camera-and-microphone-permissions"]
 featured: false

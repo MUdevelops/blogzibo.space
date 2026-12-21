@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/libreoffice-calc-beginner-mistakes.webp"
-featuredImageAlt: "Original editorial illustration for LibreOffice Calc"
+featuredImageAlt: "Editorial illustration for Beginner mistakes to avoid with LibreOffice Calc"
 canonicalURL: "https://blogzibo.space/articles/libreoffice-calc-beginner-mistakes/"
 sources: ["https://help.libreoffice.org/latest/en-US/text/scalc/main0000.html"]
 featured: false

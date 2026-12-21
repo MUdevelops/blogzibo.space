@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/cloud-sharing-links-accessibility-considerations.webp"
-featuredImageAlt: "Original editorial illustration for cloud sharing links"
+featuredImageAlt: "Editorial illustration for Accessibility considerations for cloud sharing links"
 canonicalURL: "https://blogzibo.space/articles/cloud-sharing-links-accessibility-considerations/"
 sources: ["https://support.google.com/drive/answer/7166529?hl=en"]
 featured: false

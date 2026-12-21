@@ -12,7 +12,7 @@ author: "Blogzibo"
 publishedAt: "2026-12-21"
 updatedAt: "2026-12-21"
 featuredImage: "/blog-images/html-disclosures-first-principles.webp"
-featuredImageAlt: "Original editorial illustration for HTML disclosures"
+featuredImageAlt: "Editorial illustration for HTML disclosures, explained from first principles"
 canonicalURL: "https://blogzibo.space/articles/html-disclosures-first-principles/"
 sources: ["https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"]
 featured: false
